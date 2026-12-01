@@ -1122,6 +1122,1124 @@
    }
   }
  },
+ "249500109": {
+  "code": "249500109",
+  "name": "CA de Cergy-Pontoise",
+  "kind": "epci",
+  "special": false,
+  "members": [
+   "78382",
+   "95074",
+   "95127",
+   "95183",
+   "95218",
+   "95323",
+   "95388",
+   "95450",
+   "95476",
+   "95500",
+   "95510",
+   "95572",
+   "95637"
+  ],
+  "themes": {
+   "logement": {
+    "parc": {
+     "total": {
+      "value": 92253.52179,
+      "unit": "logements",
+      "year": 2023,
+      "source": "insee_logement_2023",
+      "denominator": null,
+      "quality_flag": "partial_perimeter"
+     },
+     "residences_principales": {
+      "value": 84393.83518,
+      "unit": "logements",
+      "year": 2023,
+      "source": "insee_logement_2023",
+      "denominator": null,
+      "quality_flag": "partial_perimeter"
+     },
+     "logements_vacants_rp": {
+      "value": 5665.865609999999,
+      "unit": "logements",
+      "year": 2023,
+      "source": "insee_logement_2023",
+      "denominator": 92253.52179,
+      "quality_flag": "partial_perimeter"
+     },
+     "maisons": {
+      "value": 29853.056870000004,
+      "unit": "logements",
+      "year": 2023,
+      "source": "insee_logement_2023",
+      "denominator": 84393.83518,
+      "quality_flag": "partial_perimeter"
+     },
+     "appartements": {
+      "value": 53063.39788999999,
+      "unit": "logements",
+      "year": 2023,
+      "source": "insee_logement_2023",
+      "denominator": 84393.83518,
+      "quality_flag": "partial_perimeter"
+     },
+     "part_avant_1971": {
+      "value": 16.882384024866422,
+      "unit": "%",
+      "year": 2023,
+      "source": "insee_logement_2023",
+      "denominator": null,
+      "quality_flag": "partial_perimeter"
+     }
+    },
+    "occupation": {
+     "proprietaires": {
+      "value": 40071.69845999999,
+      "unit": "résidences principales",
+      "year": 2023,
+      "source": "insee_logement_2023",
+      "denominator": 84393.83518,
+      "quality_flag": "partial_perimeter"
+     },
+     "locataires_prive": {
+      "value": 15524.611780000001,
+      "unit": "résidences principales",
+      "year": 2023,
+      "source": "insee_logement_2023",
+      "denominator": 84393.83518,
+      "quality_flag": "partial_perimeter"
+     },
+     "locataires_social": {
+      "value": 21668.26773,
+      "unit": "résidences principales",
+      "year": 2023,
+      "source": "insee_logement_2023",
+      "denominator": 84393.83518,
+      "quality_flag": "partial_perimeter"
+     }
+    },
+    "vacance": {
+     "taux_vacance_rp": {
+      "value": 6.1416252735558565,
+      "unit": "%",
+      "year": 2023,
+      "source": "insee_logement_2023",
+      "denominator": 92253.52179,
+      "quality_flag": "partial_perimeter"
+     },
+     "vacance_privee_longue_2025": {
+      "value": 1269.0,
+      "unit": "logements",
+      "year": 2025,
+      "source": "lovac",
+      "denominator": null,
+      "quality_flag": "partial_perimeter"
+     },
+     "rupture_serie": "Rupture méthodologique en 2023 (bascule GMBI) puis rupture de production en 2025 : ne pas tracer de tendance continue sans annotation."
+    },
+    "social": {
+     "rpls_count": {
+      "value": 27694.0,
+      "unit": "logements",
+      "year": 2025,
+      "source": "rpls",
+      "denominator": null,
+      "quality_flag": "partial_perimeter"
+     },
+     "part_rpls_residences_principales": {
+      "value": 32.81519312510524,
+      "unit": "%",
+      "year": 2025,
+      "source": "rpls+insee_logement_2023",
+      "denominator": 84393.83518,
+      "quality_flag": "partial_perimeter"
+     },
+     "part_financement_tres_social": {
+      "value": 4.015310175489276,
+      "unit": "%",
+      "year": 2025,
+      "source": "rpls",
+      "denominator": 27694.0,
+      "quality_flag": "partial_perimeter"
+     },
+     "part_financement_social": {
+      "value": 77.0852892323247,
+      "unit": "%",
+      "year": 2025,
+      "source": "rpls",
+      "denominator": 27694.0,
+      "quality_flag": "partial_perimeter"
+     },
+     "part_financement_intermediaire": {
+      "value": 10.894056474326568,
+      "unit": "%",
+      "year": 2025,
+      "source": "rpls",
+      "denominator": 27694.0,
+      "quality_flag": "partial_perimeter"
+     }
+    },
+    "construction": {
+     "autorises_5ans": {
+      "value": 4005.0,
+      "unit": "logements",
+      "year": "2021-2025",
+      "source": "sitadel3",
+      "denominator": null,
+      "quality_flag": "partial_perimeter"
+     },
+     "commences_5ans": {
+      "value": 3315.0,
+      "unit": "logements",
+      "year": "2021-2025",
+      "source": "sitadel3",
+      "denominator": null,
+      "quality_flag": "partial_perimeter"
+     },
+     "serie_annuelle": [
+      {
+       "annee": "2022",
+       "autorises": 784.0,
+       "commences": 1935.0
+      },
+      {
+       "annee": "2023",
+       "autorises": 975.0,
+       "commences": 670.0
+      },
+      {
+       "annee": "2024",
+       "autorises": 979.0,
+       "commences": 710.0
+      },
+      {
+       "annee": "2025",
+       "autorises": 1267.0,
+       "commences": 0.0
+      }
+     ]
+    },
+    "renovation": {
+     "dpe_observes": {
+      "value": 52125.0,
+      "unit": "diagnostics",
+      "year": 2026,
+      "source": "dpe_ademe",
+      "denominator": null,
+      "quality_flag": "partial_perimeter"
+     },
+     "dpe_fg_part": {
+      "value": 3.9136690647482015,
+      "unit": "%",
+      "year": 2026,
+      "source": "dpe_ademe",
+      "denominator": 52125.0,
+      "quality_flag": "partial_perimeter"
+     },
+     "anah_programmes_actifs": []
+    },
+    "perimetre_partiel": true,
+    "members_covered": [
+     "95074",
+     "95127",
+     "95183",
+     "95218",
+     "95323",
+     "95388",
+     "95450",
+     "95476",
+     "95500",
+     "95510",
+     "95572",
+     "95637"
+    ],
+    "energie_chauffage": {
+     "quality_flag": "ok",
+     "annee": 2023,
+     "source": "insee_dossier_complet",
+     "repartition": [
+      {
+       "label": "Électricité",
+       "value": 32396.8,
+       "pct": 36.9
+      },
+      {
+       "label": "Gaz de ville / réseau de chaleur",
+       "value": 51026.7,
+       "pct": 58.1
+      },
+      {
+       "label": "Fioul (mazout)",
+       "value": 1426.0,
+       "pct": 1.6
+      },
+      {
+       "label": "Gaz en bouteille ou citerne",
+       "value": 280.8,
+       "pct": 0.3
+      },
+      {
+       "label": "Autre (bois, solaire, géothermie…)",
+       "value": 2634.7,
+       "pct": 3.0
+      }
+     ]
+    },
+    "anciennete_emmenagement": {
+     "quality_flag": "ok",
+     "annee": 2023,
+     "source": "insee_dossier_complet",
+     "repartition": [
+      {
+       "label": "Moins de 2 ans",
+       "value": 10865.7,
+       "pct": 12.4
+      },
+      {
+       "label": "2 à 4 ans",
+       "value": 19792.4,
+       "pct": 22.6
+      },
+      {
+       "label": "5 à 9 ans",
+       "value": 18433.7,
+       "pct": 21.0
+      },
+      {
+       "label": "10 à 19 ans",
+       "value": 17519.8,
+       "pct": 20.0
+      },
+      {
+       "label": "20 à 29 ans",
+       "value": 10349.9,
+       "pct": 11.8
+      },
+      {
+       "label": "30 ans ou plus",
+       "value": 10803.5,
+       "pct": 12.3
+      }
+     ]
+    },
+    "nb_pieces_moyen": {
+     "value": 3.6,
+     "unit": "pièces",
+     "annee": 2023,
+     "source": "insee_dossier_complet",
+     "quality_flag": "ok"
+    },
+    "part_avec_stationnement": {
+     "value": 70.4,
+     "unit": "%",
+     "annee": 2023,
+     "source": "insee_dossier_complet",
+     "quality_flag": "ok"
+    }
+   },
+   "emploi_mobilites": {
+    "scope_note": "Champs calculés sur les actifs occupés résidents de 15 ans ou plus (Insee RP2023, fichier détail Mobilités professionnelles, poids IPONDI) — pas sur la population générale de la commune.",
+    "actifs_occupes_residents": 96547.0,
+    "profession": [
+     {
+      "label": "Agriculteur",
+      "value": 52.5,
+      "pct": 0.1
+     },
+     {
+      "label": "Artisan, commerçant et chef d'entreprise",
+      "value": 4027.1,
+      "pct": 4.2
+     },
+     {
+      "label": "Cadres",
+      "value": 25345.7,
+      "pct": 26.3
+     },
+     {
+      "label": "Profession intermédiaire",
+      "value": 27271.7,
+      "pct": 28.2
+     },
+     {
+      "label": "Employé",
+      "value": 26000.2,
+      "pct": 26.9
+     },
+     {
+      "label": "Ouvrier",
+      "value": 13849.8,
+      "pct": 14.3
+     }
+    ],
+    "employment": [
+     {
+      "label": "Emploi stable",
+      "value": 75631.0,
+      "pct": 78.3
+     },
+     {
+      "label": "Contrat court / insertion",
+      "value": 13720.4,
+      "pct": 14.2
+     },
+     {
+      "label": "Indépendant / employeur",
+      "value": 7195.5,
+      "pct": 7.5
+     }
+    ],
+    "worktime": [
+     {
+      "label": "Temps complet",
+      "value": 84073.6,
+      "pct": 87.1
+     },
+     {
+      "label": "Temps partiel",
+      "value": 12473.4,
+      "pct": 12.9
+     }
+    ],
+    "transport": [
+     {
+      "label": "Pas de transport",
+      "value": 2634.7,
+      "pct": 2.7
+     },
+     {
+      "label": "Marche à pied (ou rollers, patinette)",
+      "value": 5275.6,
+      "pct": 5.5
+     },
+     {
+      "label": "Vélo (y compris à assistance électrique)",
+      "value": 1537.3,
+      "pct": 1.6
+     },
+     {
+      "label": "Deux-roues motorisé",
+      "value": 1093.5,
+      "pct": 1.1
+     },
+     {
+      "label": "Voiture, camion, fourgonnette",
+      "value": 48479.1,
+      "pct": 50.2
+     },
+     {
+      "label": "Transports en commun",
+      "value": 37526.9,
+      "pct": 38.9
+     }
+    ],
+    "cars": [
+     {
+      "label": "Sans voiture",
+      "value": 13190.8,
+      "pct": 13.7
+     },
+     {
+      "label": "Une voiture",
+      "value": 43502.4,
+      "pct": 45.1
+     },
+     {
+      "label": "Deux voitures ou plus",
+      "value": 39319.8,
+      "pct": 40.7
+     }
+    ],
+    "chomage_rp": {
+     "quality_flag": "ok",
+     "annee": 2023,
+     "source": "insee_dossier_complet",
+     "scope_note": "Chômage au sens du recensement, population 15-64 ans — champ RP, distinct des actifs occupés résidents MOBPRO ci-dessus.",
+     "taux_chomage_15_64": {
+      "value": 12.3,
+      "unit": "%",
+      "quality_flag": "ok",
+      "source": "insee_dossier_complet"
+     }
+    },
+    "salaires": {
+     "quality_flag": "ok",
+     "annee": 2023,
+     "source": "insee_dossier_complet",
+     "note": "Salaire net mensuel moyen en équivalent temps plein (EQTP).",
+     "par_sexe": {
+      "ensemble": {
+       "value": 2827.0,
+       "year": 2024,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "hommes": {
+       "value": 2961.0,
+       "year": 2024,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "femmes": {
+       "value": 2620.0,
+       "year": 2024,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      }
+     },
+     "par_csp": [
+      {
+       "label": "Cadres",
+       "value": 4723.0
+      },
+      {
+       "label": "Professions intermédiaires",
+       "value": 2687.0
+      },
+      {
+       "label": "Employés",
+       "value": 1969.0
+      },
+      {
+       "label": "Ouvriers",
+       "value": 2063.0
+      }
+     ]
+    }
+   },
+   "habitants_partiel": {
+    "diploma_scope_note": "Champs calculés sur les actifs occupés résidents de 15 ans ou plus (Insee RP2023, fichier détail Mobilités professionnelles, poids IPONDI) — pas sur la population générale de la commune.",
+    "diploma_actifs_occupes": [
+     {
+      "label": "Sans diplôme",
+      "value": 9723.3,
+      "pct": 10.1
+     },
+     {
+      "label": "Brevet",
+      "value": 2692.8,
+      "pct": 2.8
+     },
+     {
+      "label": "CAP-BEP",
+      "value": 14590.7,
+      "pct": 15.1
+     },
+     {
+      "label": "Baccalauréat",
+      "value": 20242.7,
+      "pct": 21.0
+     },
+     {
+      "label": "Bac+2",
+      "value": 14139.1,
+      "pct": 14.6
+     },
+     {
+      "label": "Bac+3 ou plus",
+      "value": 35158.4,
+      "pct": 36.4
+     }
+    ]
+   },
+   "habitants": {
+    "population_totale": {
+     "value": 220279,
+     "year": 2023,
+     "source": "insee_rp_population",
+     "quality_flag": "ok"
+    },
+    "pyramide_ages": {
+     "quality_flag": "ok",
+     "annee": 2023,
+     "source": "insee_dossier_complet",
+     "tranches": [
+      {
+       "label": "Moins de 20 ans",
+       "value": 64172.3,
+       "pct": 29.1
+      },
+      {
+       "label": "20 à 64 ans",
+       "value": 129839.2,
+       "pct": 58.9
+      },
+      {
+       "label": "65 ans ou plus",
+       "value": 26267.4,
+       "pct": 11.9
+      }
+     ]
+    },
+    "revenus_pauvrete": {
+     "niveau_vie_median": {
+      "value": 25700.0,
+      "year": 2023,
+      "source": "insee_dossier_complet",
+      "quality_flag": "ok"
+     },
+     "taux_pauvrete": {
+      "value": 18.7,
+      "year": 2023,
+      "source": "insee_dossier_complet",
+      "quality_flag": "ok"
+     }
+    },
+    "structure_familles": {
+     "quality_flag": "ok",
+     "annee": 2023,
+     "source": "insee_dossier_complet",
+     "nombre_familles": {
+      "value": 56143.37196,
+      "quality_flag": "ok"
+     },
+     "repartition": [
+      {
+       "label": "Couple sans enfant",
+       "value": 15982.1,
+       "pct": 28.5
+      },
+      {
+       "label": "Couple avec enfant(s)",
+       "value": 26902.1,
+       "pct": 47.9
+      },
+      {
+       "label": "Père seul avec enfant(s)",
+       "value": 2103.2,
+       "pct": 3.7
+      },
+      {
+       "label": "Mère seule avec enfant(s)",
+       "value": 11156.0,
+       "pct": 19.9
+      }
+     ]
+    },
+    "diplomes": {
+     "quality_flag": "ok",
+     "annee": 2023,
+     "source": "insee_dossier_complet",
+     "note": "Population non scolarisée de 15 ans ou plus.",
+     "repartition": [
+      {
+       "label": "Aucun diplôme",
+       "value": 26547.6,
+       "pct": 18.3
+      },
+      {
+       "label": "Brevet des collèges",
+       "value": 6573.2,
+       "pct": 4.5
+      },
+      {
+       "label": "CAP, BEP",
+       "value": 26302.6,
+       "pct": 18.2
+      },
+      {
+       "label": "Baccalauréat",
+       "value": 27661.5,
+       "pct": 19.1
+      },
+      {
+       "label": "Bac+2",
+       "value": 17895.5,
+       "pct": 12.4
+      },
+      {
+       "label": "Licence (bac+3/+4)",
+       "value": 17159.3,
+       "pct": 11.8
+      },
+      {
+       "label": "Bac+5 ou plus",
+       "value": 22687.9,
+       "pct": 15.7
+      }
+     ]
+    },
+    "statut_conjugal": {
+     "quality_flag": "ok",
+     "annee": 2023,
+     "source": "insee_dossier_complet",
+     "note": "Population de 15 ans ou plus.",
+     "repartition": [
+      {
+       "label": "Célibataire",
+       "value": 61694.5,
+       "pct": 35.8
+      },
+      {
+       "label": "Marié",
+       "value": 68514.3,
+       "pct": 39.8
+      },
+      {
+       "label": "En concubinage, union libre",
+       "value": 17256.2,
+       "pct": 10.0
+      },
+      {
+       "label": "Pacsé",
+       "value": 7606.1,
+       "pct": 4.4
+      },
+      {
+       "label": "Divorcé",
+       "value": 10201.6,
+       "pct": 5.9
+      },
+      {
+       "label": "Veuf",
+       "value": 6902.9,
+       "pct": 4.0
+      }
+     ]
+    },
+    "scolarisation": {
+     "quality_flag": "ok",
+     "annee": 2023,
+     "source": "insee_dossier_complet",
+     "note": "Taux de scolarisation par tranche d'âge.",
+     "par_tranche": [
+      {
+       "label": "2-5 ans",
+       "value": 9373.5,
+       "pct": 72.8
+      },
+      {
+       "label": "6-10 ans",
+       "value": 16033.9,
+       "pct": 96.9
+      },
+      {
+       "label": "11-14 ans",
+       "value": 12117.2,
+       "pct": 98.5
+      },
+      {
+       "label": "15-17 ans",
+       "value": 8951.4,
+       "pct": 96.5
+      },
+      {
+       "label": "18-24 ans",
+       "value": 14405.4,
+       "pct": 60.5
+      },
+      {
+       "label": "25-29 ans",
+       "value": 2063.8,
+       "pct": 13.2
+      }
+     ]
+    },
+    "mobilite_residentielle": {
+     "quality_flag": "ok",
+     "annee": 2023,
+     "source": "insee_dossier_complet",
+     "note": "Lieu de résidence un an auparavant, population de 1 an ou plus.",
+     "repartition": [
+      {
+       "label": "N'a pas déménagé",
+       "value": 196053.1,
+       "pct": 90.4
+      },
+      {
+       "label": "A déménagé dans la commune",
+       "value": 6675.5,
+       "pct": 3.1
+      },
+      {
+       "label": "Vient d'une autre commune du département",
+       "value": 6037.2,
+       "pct": 2.8
+      },
+      {
+       "label": "Vient d'ailleurs (autre département/pays)",
+       "value": 8166.1,
+       "pct": 3.8
+      }
+     ]
+    },
+    "nombre_enfants": {
+     "quality_flag": "ok",
+     "annee": 2023,
+     "source": "insee_dossier_complet",
+     "note": "Enfants de moins de 25 ans par famille.",
+     "repartition": [
+      {
+       "label": "0 enfant",
+       "value": 20669.5,
+       "pct": 36.8
+      },
+      {
+       "label": "1 enfant",
+       "value": 13542.6,
+       "pct": 24.1
+      },
+      {
+       "label": "2 enfants",
+       "value": 13058.7,
+       "pct": 23.3
+      },
+      {
+       "label": "3 enfants",
+       "value": 6228.2,
+       "pct": 11.1
+      },
+      {
+       "label": "4 enfants ou plus",
+       "value": 2644.4,
+       "pct": 4.7
+      }
+     ]
+    },
+    "categorie_socioprofessionnelle": {
+     "quality_flag": "ok",
+     "annee": 2023,
+     "source": "insee_dossier_complet",
+     "note": "Population totale de 15 ans ou plus (actifs, retraités, inactifs) — pas seulement les actifs occupés (voir Emploi & Mobilités).",
+     "repartition": [
+      {
+       "label": "Cadres et professions intellectuelles supérieures",
+       "value": 26512.9,
+       "pct": 15.4
+      },
+      {
+       "label": "Professions intermédiaires",
+       "value": 29467.8,
+       "pct": 17.1
+      },
+      {
+       "label": "Employés",
+       "value": 30473.6,
+       "pct": 17.7
+      },
+      {
+       "label": "Ouvriers",
+       "value": 16530.6,
+       "pct": 9.6
+      },
+      {
+       "label": "Artisans, commerçants, chefs d'entreprise",
+       "value": 4393.7,
+       "pct": 2.6
+      },
+      {
+       "label": "Agriculteurs",
+       "value": 52.5,
+       "pct": 0.0
+      },
+      {
+       "label": "Retraités",
+       "value": 29375.6,
+       "pct": 17.1
+      },
+      {
+       "label": "Autres inactifs (dont étudiants)",
+       "value": 35337.2,
+       "pct": 20.5
+      }
+     ]
+    }
+   },
+   "economie_equipements": {
+    "entreprises": {
+     "etablissements_actifs": {
+      "value": 17651.0,
+      "year": 2024,
+      "source": "insee_dossier_complet",
+      "quality_flag": "ok"
+     },
+     "emplois_salaries": {
+      "value": 105529.0,
+      "unit": "emplois",
+      "annee": 2024,
+      "source": "insee_dossier_complet",
+      "quality_flag": "ok",
+      "note": "Effectifs salariés présents fin décembre — champ résultats sectoriels REE, plus restreint que les établissements actifs."
+     },
+     "annee": 2024,
+     "secteurs": [
+      {
+       "label": "Commerce, transports, hébergement-restauration",
+       "value": 4893.0,
+       "pct": 27.7
+      },
+      {
+       "label": "Administration, enseignement, santé, action sociale",
+       "value": 2501.0,
+       "pct": 14.2
+      },
+      {
+       "label": "Activités spécialisées, scientifiques, services aux entreprises",
+       "value": 3905.0,
+       "pct": 22.1
+      },
+      {
+       "label": "Autres activités de services",
+       "value": 1383.0,
+       "pct": 7.8
+      },
+      {
+       "label": "Construction",
+       "value": 1512.0,
+       "pct": 8.6
+      },
+      {
+       "label": "Industrie",
+       "value": 844.0,
+       "pct": 4.8
+      },
+      {
+       "label": "Activités financières et d'assurance",
+       "value": 648.0,
+       "pct": 3.7
+      },
+      {
+       "label": "Activités immobilières",
+       "value": 587.0,
+       "pct": 3.3
+      },
+      {
+       "label": "Information et communication",
+       "value": 1378.0,
+       "pct": 7.8
+      }
+     ],
+     "par_taille": [
+      {
+       "label": "0 salarié",
+       "value": 661.0,
+       "pct": 10.2
+      },
+      {
+       "label": "1 à 4 salariés",
+       "value": 3086.0,
+       "pct": 47.7
+      },
+      {
+       "label": "5 à 9 salariés",
+       "value": 1213.0,
+       "pct": 18.8
+      },
+      {
+       "label": "10 à 19 salariés",
+       "value": 755.0,
+       "pct": 11.7
+      },
+      {
+       "label": "20 à 49 salariés",
+       "value": 443.0,
+       "pct": 6.9
+      },
+      {
+       "label": "50 salariés ou plus",
+       "value": 309.0,
+       "pct": 4.8
+      }
+     ],
+     "par_taille_note": "Champ légèrement plus restreint que le total des établissements actifs (résultats sectoriels REE) : pourcentages calculés sur le total des tranches, pas sur le total ci-dessus."
+    },
+    "creations": {
+     "annee": 2025,
+     "quality_flag": "ok",
+     "entreprises_2025": {
+      "value": 4744.0,
+      "year": 2025,
+      "source": "insee_dossier_complet",
+      "quality_flag": "ok"
+     },
+     "etablissements_2025": {
+      "value": 5226.0,
+      "year": 2025,
+      "source": "insee_dossier_complet",
+      "quality_flag": "ok"
+     }
+    },
+    "tourisme": {
+     "hotels": {
+      "etablissements": {
+       "value": 17.0,
+       "year": 2026,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "places": {
+       "value": 1332.0,
+       "year": 2026,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      }
+     },
+     "campings": {
+      "etablissements": {
+       "value": 0.0,
+       "year": 2026,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "places": {
+       "value": 0.0,
+       "year": 2026,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      }
+     },
+     "autres_hebergements": {
+      "etablissements": {
+       "value": 1.0,
+       "year": 2026,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "places_lits": {
+       "value": 520.0,
+       "year": 2026,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      }
+     },
+     "annee": 2026
+    },
+    "equipements": {
+     "annee": 2025,
+     "denombrement": {
+      "Supérette": {
+       "value": 17.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "Épicerie": {
+       "value": 93.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "Hypermarché / grand magasin": {
+       "value": 8.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "Supermarché": {
+       "value": 29.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "Boulangerie-pâtisserie": {
+       "value": 115.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "Station-service": {
+       "value": 16.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "Station de recharge de véhicules électriques": {
+       "value": 74.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "Coiffure": {
+       "value": 195.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "Médecin généraliste": {
+       "value": 127.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "Pharmacie": {
+       "value": 50.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "Chirurgien-dentiste": {
+       "value": 162.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "Masseur-kinésithérapeute": {
+       "value": 147.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "Infirmier": {
+       "value": 152.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "Psychologue": {
+       "value": 129.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "École maternelle": {
+       "value": 50.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "École primaire": {
+       "value": 38.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "École élémentaire": {
+       "value": 55.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "Collège": {
+       "value": 28.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "Lycée général et/ou technologique": {
+       "value": 12.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "Lycée d'enseignement professionnel": {
+       "value": 3.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "Bibliothèque": {
+       "value": 18.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      }
+     }
+    }
+   }
+  }
+ },
  "249500430": {
   "code": "249500430",
   "name": "CC Sausseron Impressionnistes",
@@ -3348,1124 +4466,6 @@
    }
   }
  },
- "249500109": {
-  "code": "249500109",
-  "name": "CA de Cergy-Pontoise",
-  "kind": "epci",
-  "special": false,
-  "members": [
-   "78382",
-   "95074",
-   "95127",
-   "95183",
-   "95218",
-   "95323",
-   "95388",
-   "95450",
-   "95476",
-   "95500",
-   "95510",
-   "95572",
-   "95637"
-  ],
-  "themes": {
-   "logement": {
-    "parc": {
-     "total": {
-      "value": 92253.52179,
-      "unit": "logements",
-      "year": 2023,
-      "source": "insee_logement_2023",
-      "denominator": null,
-      "quality_flag": "partial_perimeter"
-     },
-     "residences_principales": {
-      "value": 84393.83518,
-      "unit": "logements",
-      "year": 2023,
-      "source": "insee_logement_2023",
-      "denominator": null,
-      "quality_flag": "partial_perimeter"
-     },
-     "logements_vacants_rp": {
-      "value": 5665.865609999999,
-      "unit": "logements",
-      "year": 2023,
-      "source": "insee_logement_2023",
-      "denominator": 92253.52179,
-      "quality_flag": "partial_perimeter"
-     },
-     "maisons": {
-      "value": 29853.056870000004,
-      "unit": "logements",
-      "year": 2023,
-      "source": "insee_logement_2023",
-      "denominator": 84393.83518,
-      "quality_flag": "partial_perimeter"
-     },
-     "appartements": {
-      "value": 53063.39788999999,
-      "unit": "logements",
-      "year": 2023,
-      "source": "insee_logement_2023",
-      "denominator": 84393.83518,
-      "quality_flag": "partial_perimeter"
-     },
-     "part_avant_1971": {
-      "value": 16.882384024866422,
-      "unit": "%",
-      "year": 2023,
-      "source": "insee_logement_2023",
-      "denominator": null,
-      "quality_flag": "partial_perimeter"
-     }
-    },
-    "occupation": {
-     "proprietaires": {
-      "value": 40071.69845999999,
-      "unit": "résidences principales",
-      "year": 2023,
-      "source": "insee_logement_2023",
-      "denominator": 84393.83518,
-      "quality_flag": "partial_perimeter"
-     },
-     "locataires_prive": {
-      "value": 15524.611780000001,
-      "unit": "résidences principales",
-      "year": 2023,
-      "source": "insee_logement_2023",
-      "denominator": 84393.83518,
-      "quality_flag": "partial_perimeter"
-     },
-     "locataires_social": {
-      "value": 21668.26773,
-      "unit": "résidences principales",
-      "year": 2023,
-      "source": "insee_logement_2023",
-      "denominator": 84393.83518,
-      "quality_flag": "partial_perimeter"
-     }
-    },
-    "vacance": {
-     "taux_vacance_rp": {
-      "value": 6.1416252735558565,
-      "unit": "%",
-      "year": 2023,
-      "source": "insee_logement_2023",
-      "denominator": 92253.52179,
-      "quality_flag": "partial_perimeter"
-     },
-     "vacance_privee_longue_2025": {
-      "value": 1269.0,
-      "unit": "logements",
-      "year": 2025,
-      "source": "lovac",
-      "denominator": null,
-      "quality_flag": "partial_perimeter"
-     },
-     "rupture_serie": "Rupture méthodologique en 2023 (bascule GMBI) puis rupture de production en 2025 : ne pas tracer de tendance continue sans annotation."
-    },
-    "social": {
-     "rpls_count": {
-      "value": 27694.0,
-      "unit": "logements",
-      "year": 2025,
-      "source": "rpls",
-      "denominator": null,
-      "quality_flag": "partial_perimeter"
-     },
-     "part_rpls_residences_principales": {
-      "value": 32.81519312510524,
-      "unit": "%",
-      "year": 2025,
-      "source": "rpls+insee_logement_2023",
-      "denominator": 84393.83518,
-      "quality_flag": "partial_perimeter"
-     },
-     "part_financement_tres_social": {
-      "value": 4.015310175489276,
-      "unit": "%",
-      "year": 2025,
-      "source": "rpls",
-      "denominator": 27694.0,
-      "quality_flag": "partial_perimeter"
-     },
-     "part_financement_social": {
-      "value": 77.0852892323247,
-      "unit": "%",
-      "year": 2025,
-      "source": "rpls",
-      "denominator": 27694.0,
-      "quality_flag": "partial_perimeter"
-     },
-     "part_financement_intermediaire": {
-      "value": 10.894056474326568,
-      "unit": "%",
-      "year": 2025,
-      "source": "rpls",
-      "denominator": 27694.0,
-      "quality_flag": "partial_perimeter"
-     }
-    },
-    "construction": {
-     "autorises_5ans": {
-      "value": 4005.0,
-      "unit": "logements",
-      "year": "2021-2025",
-      "source": "sitadel3",
-      "denominator": null,
-      "quality_flag": "partial_perimeter"
-     },
-     "commences_5ans": {
-      "value": 3315.0,
-      "unit": "logements",
-      "year": "2021-2025",
-      "source": "sitadel3",
-      "denominator": null,
-      "quality_flag": "partial_perimeter"
-     },
-     "serie_annuelle": [
-      {
-       "annee": "2022",
-       "autorises": 784.0,
-       "commences": 1935.0
-      },
-      {
-       "annee": "2023",
-       "autorises": 975.0,
-       "commences": 670.0
-      },
-      {
-       "annee": "2024",
-       "autorises": 979.0,
-       "commences": 710.0
-      },
-      {
-       "annee": "2025",
-       "autorises": 1267.0,
-       "commences": 0.0
-      }
-     ]
-    },
-    "renovation": {
-     "dpe_observes": {
-      "value": 52125.0,
-      "unit": "diagnostics",
-      "year": 2026,
-      "source": "dpe_ademe",
-      "denominator": null,
-      "quality_flag": "partial_perimeter"
-     },
-     "dpe_fg_part": {
-      "value": 3.9136690647482015,
-      "unit": "%",
-      "year": 2026,
-      "source": "dpe_ademe",
-      "denominator": 52125.0,
-      "quality_flag": "partial_perimeter"
-     },
-     "anah_programmes_actifs": []
-    },
-    "perimetre_partiel": true,
-    "members_covered": [
-     "95074",
-     "95127",
-     "95183",
-     "95218",
-     "95323",
-     "95388",
-     "95450",
-     "95476",
-     "95500",
-     "95510",
-     "95572",
-     "95637"
-    ],
-    "energie_chauffage": {
-     "quality_flag": "ok",
-     "annee": 2023,
-     "source": "insee_dossier_complet",
-     "repartition": [
-      {
-       "label": "Électricité",
-       "value": 32396.8,
-       "pct": 36.9
-      },
-      {
-       "label": "Gaz de ville / réseau de chaleur",
-       "value": 51026.7,
-       "pct": 58.1
-      },
-      {
-       "label": "Fioul (mazout)",
-       "value": 1426.0,
-       "pct": 1.6
-      },
-      {
-       "label": "Gaz en bouteille ou citerne",
-       "value": 280.8,
-       "pct": 0.3
-      },
-      {
-       "label": "Autre (bois, solaire, géothermie…)",
-       "value": 2634.7,
-       "pct": 3.0
-      }
-     ]
-    },
-    "anciennete_emmenagement": {
-     "quality_flag": "ok",
-     "annee": 2023,
-     "source": "insee_dossier_complet",
-     "repartition": [
-      {
-       "label": "Moins de 2 ans",
-       "value": 10865.7,
-       "pct": 12.4
-      },
-      {
-       "label": "2 à 4 ans",
-       "value": 19792.4,
-       "pct": 22.6
-      },
-      {
-       "label": "5 à 9 ans",
-       "value": 18433.7,
-       "pct": 21.0
-      },
-      {
-       "label": "10 à 19 ans",
-       "value": 17519.8,
-       "pct": 20.0
-      },
-      {
-       "label": "20 à 29 ans",
-       "value": 10349.9,
-       "pct": 11.8
-      },
-      {
-       "label": "30 ans ou plus",
-       "value": 10803.5,
-       "pct": 12.3
-      }
-     ]
-    },
-    "nb_pieces_moyen": {
-     "value": 3.6,
-     "unit": "pièces",
-     "annee": 2023,
-     "source": "insee_dossier_complet",
-     "quality_flag": "ok"
-    },
-    "part_avec_stationnement": {
-     "value": 70.4,
-     "unit": "%",
-     "annee": 2023,
-     "source": "insee_dossier_complet",
-     "quality_flag": "ok"
-    }
-   },
-   "emploi_mobilites": {
-    "scope_note": "Champs calculés sur les actifs occupés résidents de 15 ans ou plus (Insee RP2023, fichier détail Mobilités professionnelles, poids IPONDI) — pas sur la population générale de la commune.",
-    "actifs_occupes_residents": 96547.0,
-    "profession": [
-     {
-      "label": "Agriculteur",
-      "value": 52.5,
-      "pct": 0.1
-     },
-     {
-      "label": "Artisan, commerçant et chef d'entreprise",
-      "value": 4027.1,
-      "pct": 4.2
-     },
-     {
-      "label": "Cadres",
-      "value": 25345.7,
-      "pct": 26.3
-     },
-     {
-      "label": "Profession intermédiaire",
-      "value": 27271.7,
-      "pct": 28.2
-     },
-     {
-      "label": "Employé",
-      "value": 26000.2,
-      "pct": 26.9
-     },
-     {
-      "label": "Ouvrier",
-      "value": 13849.8,
-      "pct": 14.3
-     }
-    ],
-    "employment": [
-     {
-      "label": "Emploi stable",
-      "value": 75631.0,
-      "pct": 78.3
-     },
-     {
-      "label": "Contrat court / insertion",
-      "value": 13720.4,
-      "pct": 14.2
-     },
-     {
-      "label": "Indépendant / employeur",
-      "value": 7195.5,
-      "pct": 7.5
-     }
-    ],
-    "worktime": [
-     {
-      "label": "Temps complet",
-      "value": 84073.6,
-      "pct": 87.1
-     },
-     {
-      "label": "Temps partiel",
-      "value": 12473.4,
-      "pct": 12.9
-     }
-    ],
-    "transport": [
-     {
-      "label": "Pas de transport",
-      "value": 2634.7,
-      "pct": 2.7
-     },
-     {
-      "label": "Marche à pied (ou rollers, patinette)",
-      "value": 5275.6,
-      "pct": 5.5
-     },
-     {
-      "label": "Vélo (y compris à assistance électrique)",
-      "value": 1537.3,
-      "pct": 1.6
-     },
-     {
-      "label": "Deux-roues motorisé",
-      "value": 1093.5,
-      "pct": 1.1
-     },
-     {
-      "label": "Voiture, camion, fourgonnette",
-      "value": 48479.1,
-      "pct": 50.2
-     },
-     {
-      "label": "Transports en commun",
-      "value": 37526.9,
-      "pct": 38.9
-     }
-    ],
-    "cars": [
-     {
-      "label": "Sans voiture",
-      "value": 13190.8,
-      "pct": 13.7
-     },
-     {
-      "label": "Une voiture",
-      "value": 43502.4,
-      "pct": 45.1
-     },
-     {
-      "label": "Deux voitures ou plus",
-      "value": 39319.8,
-      "pct": 40.7
-     }
-    ],
-    "chomage_rp": {
-     "quality_flag": "ok",
-     "annee": 2023,
-     "source": "insee_dossier_complet",
-     "scope_note": "Chômage au sens du recensement, population 15-64 ans — champ RP, distinct des actifs occupés résidents MOBPRO ci-dessus.",
-     "taux_chomage_15_64": {
-      "value": 12.3,
-      "unit": "%",
-      "quality_flag": "ok",
-      "source": "insee_dossier_complet"
-     }
-    },
-    "salaires": {
-     "quality_flag": "ok",
-     "annee": 2023,
-     "source": "insee_dossier_complet",
-     "note": "Salaire net mensuel moyen en équivalent temps plein (EQTP).",
-     "par_sexe": {
-      "ensemble": {
-       "value": 2827.0,
-       "year": 2024,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "hommes": {
-       "value": 2961.0,
-       "year": 2024,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "femmes": {
-       "value": 2620.0,
-       "year": 2024,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      }
-     },
-     "par_csp": [
-      {
-       "label": "Cadres",
-       "value": 4723.0
-      },
-      {
-       "label": "Professions intermédiaires",
-       "value": 2687.0
-      },
-      {
-       "label": "Employés",
-       "value": 1969.0
-      },
-      {
-       "label": "Ouvriers",
-       "value": 2063.0
-      }
-     ]
-    }
-   },
-   "habitants_partiel": {
-    "diploma_scope_note": "Champs calculés sur les actifs occupés résidents de 15 ans ou plus (Insee RP2023, fichier détail Mobilités professionnelles, poids IPONDI) — pas sur la population générale de la commune.",
-    "diploma_actifs_occupes": [
-     {
-      "label": "Sans diplôme",
-      "value": 9723.3,
-      "pct": 10.1
-     },
-     {
-      "label": "Brevet",
-      "value": 2692.8,
-      "pct": 2.8
-     },
-     {
-      "label": "CAP-BEP",
-      "value": 14590.7,
-      "pct": 15.1
-     },
-     {
-      "label": "Baccalauréat",
-      "value": 20242.7,
-      "pct": 21.0
-     },
-     {
-      "label": "Bac+2",
-      "value": 14139.1,
-      "pct": 14.6
-     },
-     {
-      "label": "Bac+3 ou plus",
-      "value": 35158.4,
-      "pct": 36.4
-     }
-    ]
-   },
-   "habitants": {
-    "population_totale": {
-     "value": 220279,
-     "year": 2023,
-     "source": "insee_rp_population",
-     "quality_flag": "ok"
-    },
-    "pyramide_ages": {
-     "quality_flag": "ok",
-     "annee": 2023,
-     "source": "insee_dossier_complet",
-     "tranches": [
-      {
-       "label": "Moins de 20 ans",
-       "value": 64172.3,
-       "pct": 29.1
-      },
-      {
-       "label": "20 à 64 ans",
-       "value": 129839.2,
-       "pct": 58.9
-      },
-      {
-       "label": "65 ans ou plus",
-       "value": 26267.4,
-       "pct": 11.9
-      }
-     ]
-    },
-    "revenus_pauvrete": {
-     "niveau_vie_median": {
-      "value": 25700.0,
-      "year": 2023,
-      "source": "insee_dossier_complet",
-      "quality_flag": "ok"
-     },
-     "taux_pauvrete": {
-      "value": 18.7,
-      "year": 2023,
-      "source": "insee_dossier_complet",
-      "quality_flag": "ok"
-     }
-    },
-    "structure_familles": {
-     "quality_flag": "ok",
-     "annee": 2023,
-     "source": "insee_dossier_complet",
-     "nombre_familles": {
-      "value": 56143.37196,
-      "quality_flag": "ok"
-     },
-     "repartition": [
-      {
-       "label": "Couple sans enfant",
-       "value": 15982.1,
-       "pct": 28.5
-      },
-      {
-       "label": "Couple avec enfant(s)",
-       "value": 26902.1,
-       "pct": 47.9
-      },
-      {
-       "label": "Père seul avec enfant(s)",
-       "value": 2103.2,
-       "pct": 3.7
-      },
-      {
-       "label": "Mère seule avec enfant(s)",
-       "value": 11156.0,
-       "pct": 19.9
-      }
-     ]
-    },
-    "diplomes": {
-     "quality_flag": "ok",
-     "annee": 2023,
-     "source": "insee_dossier_complet",
-     "note": "Population non scolarisée de 15 ans ou plus.",
-     "repartition": [
-      {
-       "label": "Aucun diplôme",
-       "value": 26547.6,
-       "pct": 18.3
-      },
-      {
-       "label": "Brevet des collèges",
-       "value": 6573.2,
-       "pct": 4.5
-      },
-      {
-       "label": "CAP, BEP",
-       "value": 26302.6,
-       "pct": 18.2
-      },
-      {
-       "label": "Baccalauréat",
-       "value": 27661.5,
-       "pct": 19.1
-      },
-      {
-       "label": "Bac+2",
-       "value": 17895.5,
-       "pct": 12.4
-      },
-      {
-       "label": "Licence (bac+3/+4)",
-       "value": 17159.3,
-       "pct": 11.8
-      },
-      {
-       "label": "Bac+5 ou plus",
-       "value": 22687.9,
-       "pct": 15.7
-      }
-     ]
-    },
-    "statut_conjugal": {
-     "quality_flag": "ok",
-     "annee": 2023,
-     "source": "insee_dossier_complet",
-     "note": "Population de 15 ans ou plus.",
-     "repartition": [
-      {
-       "label": "Célibataire",
-       "value": 61694.5,
-       "pct": 35.8
-      },
-      {
-       "label": "Marié",
-       "value": 68514.3,
-       "pct": 39.8
-      },
-      {
-       "label": "En concubinage, union libre",
-       "value": 17256.2,
-       "pct": 10.0
-      },
-      {
-       "label": "Pacsé",
-       "value": 7606.1,
-       "pct": 4.4
-      },
-      {
-       "label": "Divorcé",
-       "value": 10201.6,
-       "pct": 5.9
-      },
-      {
-       "label": "Veuf",
-       "value": 6902.9,
-       "pct": 4.0
-      }
-     ]
-    },
-    "scolarisation": {
-     "quality_flag": "ok",
-     "annee": 2023,
-     "source": "insee_dossier_complet",
-     "note": "Taux de scolarisation par tranche d'âge.",
-     "par_tranche": [
-      {
-       "label": "2-5 ans",
-       "value": 9373.5,
-       "pct": 72.8
-      },
-      {
-       "label": "6-10 ans",
-       "value": 16033.9,
-       "pct": 96.9
-      },
-      {
-       "label": "11-14 ans",
-       "value": 12117.2,
-       "pct": 98.5
-      },
-      {
-       "label": "15-17 ans",
-       "value": 8951.4,
-       "pct": 96.5
-      },
-      {
-       "label": "18-24 ans",
-       "value": 14405.4,
-       "pct": 60.5
-      },
-      {
-       "label": "25-29 ans",
-       "value": 2063.8,
-       "pct": 13.2
-      }
-     ]
-    },
-    "mobilite_residentielle": {
-     "quality_flag": "ok",
-     "annee": 2023,
-     "source": "insee_dossier_complet",
-     "note": "Lieu de résidence un an auparavant, population de 1 an ou plus.",
-     "repartition": [
-      {
-       "label": "N'a pas déménagé",
-       "value": 196053.1,
-       "pct": 90.4
-      },
-      {
-       "label": "A déménagé dans la commune",
-       "value": 6675.5,
-       "pct": 3.1
-      },
-      {
-       "label": "Vient d'une autre commune du département",
-       "value": 6037.2,
-       "pct": 2.8
-      },
-      {
-       "label": "Vient d'ailleurs (autre département/pays)",
-       "value": 8166.1,
-       "pct": 3.8
-      }
-     ]
-    },
-    "nombre_enfants": {
-     "quality_flag": "ok",
-     "annee": 2023,
-     "source": "insee_dossier_complet",
-     "note": "Enfants de moins de 25 ans par famille.",
-     "repartition": [
-      {
-       "label": "0 enfant",
-       "value": 20669.5,
-       "pct": 36.8
-      },
-      {
-       "label": "1 enfant",
-       "value": 13542.6,
-       "pct": 24.1
-      },
-      {
-       "label": "2 enfants",
-       "value": 13058.7,
-       "pct": 23.3
-      },
-      {
-       "label": "3 enfants",
-       "value": 6228.2,
-       "pct": 11.1
-      },
-      {
-       "label": "4 enfants ou plus",
-       "value": 2644.4,
-       "pct": 4.7
-      }
-     ]
-    },
-    "categorie_socioprofessionnelle": {
-     "quality_flag": "ok",
-     "annee": 2023,
-     "source": "insee_dossier_complet",
-     "note": "Population totale de 15 ans ou plus (actifs, retraités, inactifs) — pas seulement les actifs occupés (voir Emploi & Mobilités).",
-     "repartition": [
-      {
-       "label": "Cadres et professions intellectuelles supérieures",
-       "value": 26512.9,
-       "pct": 15.4
-      },
-      {
-       "label": "Professions intermédiaires",
-       "value": 29467.8,
-       "pct": 17.1
-      },
-      {
-       "label": "Employés",
-       "value": 30473.6,
-       "pct": 17.7
-      },
-      {
-       "label": "Ouvriers",
-       "value": 16530.6,
-       "pct": 9.6
-      },
-      {
-       "label": "Artisans, commerçants, chefs d'entreprise",
-       "value": 4393.7,
-       "pct": 2.6
-      },
-      {
-       "label": "Agriculteurs",
-       "value": 52.5,
-       "pct": 0.0
-      },
-      {
-       "label": "Retraités",
-       "value": 29375.6,
-       "pct": 17.1
-      },
-      {
-       "label": "Autres inactifs (dont étudiants)",
-       "value": 35337.2,
-       "pct": 20.5
-      }
-     ]
-    }
-   },
-   "economie_equipements": {
-    "entreprises": {
-     "etablissements_actifs": {
-      "value": 17651.0,
-      "year": 2024,
-      "source": "insee_dossier_complet",
-      "quality_flag": "ok"
-     },
-     "emplois_salaries": {
-      "value": 105529.0,
-      "unit": "emplois",
-      "annee": 2024,
-      "source": "insee_dossier_complet",
-      "quality_flag": "ok",
-      "note": "Effectifs salariés présents fin décembre — champ résultats sectoriels REE, plus restreint que les établissements actifs."
-     },
-     "annee": 2024,
-     "secteurs": [
-      {
-       "label": "Commerce, transports, hébergement-restauration",
-       "value": 4893.0,
-       "pct": 27.7
-      },
-      {
-       "label": "Administration, enseignement, santé, action sociale",
-       "value": 2501.0,
-       "pct": 14.2
-      },
-      {
-       "label": "Activités spécialisées, scientifiques, services aux entreprises",
-       "value": 3905.0,
-       "pct": 22.1
-      },
-      {
-       "label": "Autres activités de services",
-       "value": 1383.0,
-       "pct": 7.8
-      },
-      {
-       "label": "Construction",
-       "value": 1512.0,
-       "pct": 8.6
-      },
-      {
-       "label": "Industrie",
-       "value": 844.0,
-       "pct": 4.8
-      },
-      {
-       "label": "Activités financières et d'assurance",
-       "value": 648.0,
-       "pct": 3.7
-      },
-      {
-       "label": "Activités immobilières",
-       "value": 587.0,
-       "pct": 3.3
-      },
-      {
-       "label": "Information et communication",
-       "value": 1378.0,
-       "pct": 7.8
-      }
-     ],
-     "par_taille": [
-      {
-       "label": "0 salarié",
-       "value": 661.0,
-       "pct": 10.2
-      },
-      {
-       "label": "1 à 4 salariés",
-       "value": 3086.0,
-       "pct": 47.7
-      },
-      {
-       "label": "5 à 9 salariés",
-       "value": 1213.0,
-       "pct": 18.8
-      },
-      {
-       "label": "10 à 19 salariés",
-       "value": 755.0,
-       "pct": 11.7
-      },
-      {
-       "label": "20 à 49 salariés",
-       "value": 443.0,
-       "pct": 6.9
-      },
-      {
-       "label": "50 salariés ou plus",
-       "value": 309.0,
-       "pct": 4.8
-      }
-     ],
-     "par_taille_note": "Champ légèrement plus restreint que le total des établissements actifs (résultats sectoriels REE) : pourcentages calculés sur le total des tranches, pas sur le total ci-dessus."
-    },
-    "creations": {
-     "annee": 2025,
-     "quality_flag": "ok",
-     "entreprises_2025": {
-      "value": 4744.0,
-      "year": 2025,
-      "source": "insee_dossier_complet",
-      "quality_flag": "ok"
-     },
-     "etablissements_2025": {
-      "value": 5226.0,
-      "year": 2025,
-      "source": "insee_dossier_complet",
-      "quality_flag": "ok"
-     }
-    },
-    "tourisme": {
-     "hotels": {
-      "etablissements": {
-       "value": 17.0,
-       "year": 2026,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "places": {
-       "value": 1332.0,
-       "year": 2026,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      }
-     },
-     "campings": {
-      "etablissements": {
-       "value": 0.0,
-       "year": 2026,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "places": {
-       "value": 0.0,
-       "year": 2026,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      }
-     },
-     "autres_hebergements": {
-      "etablissements": {
-       "value": 1.0,
-       "year": 2026,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "places_lits": {
-       "value": 520.0,
-       "year": 2026,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      }
-     },
-     "annee": 2026
-    },
-    "equipements": {
-     "annee": 2025,
-     "denombrement": {
-      "Supérette": {
-       "value": 17.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "Épicerie": {
-       "value": 93.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "Hypermarché / grand magasin": {
-       "value": 8.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "Supermarché": {
-       "value": 29.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "Boulangerie-pâtisserie": {
-       "value": 115.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "Station-service": {
-       "value": 16.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "Station de recharge de véhicules électriques": {
-       "value": 74.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "Coiffure": {
-       "value": 195.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "Médecin généraliste": {
-       "value": 127.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "Pharmacie": {
-       "value": 50.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "Chirurgien-dentiste": {
-       "value": 162.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "Masseur-kinésithérapeute": {
-       "value": 147.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "Infirmier": {
-       "value": 152.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "Psychologue": {
-       "value": 129.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "École maternelle": {
-       "value": 50.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "École primaire": {
-       "value": 38.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "École élémentaire": {
-       "value": 55.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "Collège": {
-       "value": 28.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "Lycée général et/ou technologique": {
-       "value": 12.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "Lycée d'enseignement professionnel": {
-       "value": 3.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "Bibliothèque": {
-       "value": 18.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      }
-     }
-    }
-   }
-  }
- },
  "200056380": {
   "code": "200056380",
   "name": "CA Plaine Vallée",
@@ -5594,19 +5594,44 @@
    }
   }
  },
- "special-95063": {
-  "code": "special-95063",
-  "name": "Bezons",
+ "249500513": {
+  "code": "249500513",
+  "name": "CC du Vexin-Val de Seine",
   "kind": "epci",
-  "special": true,
+  "special": false,
   "members": [
-   "95063"
+   "95008",
+   "95011",
+   "95012",
+   "95024",
+   "95046",
+   "95101",
+   "95119",
+   "95139",
+   "95141",
+   "95150",
+   "95157",
+   "95270",
+   "95301",
+   "95309",
+   "95355",
+   "95379",
+   "95429",
+   "95462",
+   "95523",
+   "95541",
+   "95543",
+   "95554",
+   "95651",
+   "95656",
+   "95676",
+   "95690"
   ],
   "themes": {
    "logement": {
     "parc": {
      "total": {
-      "value": 14900.162869999998,
+      "value": 7987.30765,
       "unit": "logements",
       "year": 2023,
       "source": "insee_logement_2023",
@@ -5614,7 +5639,7 @@
       "quality_flag": "ok"
      },
      "residences_principales": {
-      "value": 13564.983909999999,
+      "value": 6797.0922500000015,
       "unit": "logements",
       "year": 2023,
       "source": "insee_logement_2023",
@@ -5622,31 +5647,31 @@
       "quality_flag": "ok"
      },
      "logements_vacants_rp": {
-      "value": 1221.8700200000003,
+      "value": 604.9555000000001,
       "unit": "logements",
       "year": 2023,
       "source": "insee_logement_2023",
-      "denominator": 14900.162869999998,
+      "denominator": 7987.30765,
       "quality_flag": "ok"
      },
      "maisons": {
-      "value": 3664.18075,
+      "value": 5393.586690000001,
       "unit": "logements",
       "year": 2023,
       "source": "insee_logement_2023",
-      "denominator": 13564.983909999999,
+      "denominator": 6797.0922500000015,
       "quality_flag": "ok"
      },
      "appartements": {
-      "value": 9721.850910000001,
+      "value": 1363.0675999999999,
       "unit": "logements",
       "year": 2023,
       "source": "insee_logement_2023",
-      "denominator": 13564.983909999999,
+      "denominator": 6797.0922500000015,
       "quality_flag": "ok"
      },
      "part_avant_1971": {
-      "value": 38.97204121342744,
+      "value": 57.872549465350545,
       "unit": "%",
       "year": 2023,
       "source": "insee_logement_2023",
@@ -5656,41 +5681,41 @@
     },
     "occupation": {
      "proprietaires": {
-      "value": 6105.019840000001,
+      "value": 4810.1949,
       "unit": "résidences principales",
       "year": 2023,
       "source": "insee_logement_2023",
-      "denominator": 13564.983909999999,
+      "denominator": 6797.0922500000015,
       "quality_flag": "ok"
      },
      "locataires_prive": {
-      "value": 2836.61977,
+      "value": 1066.61642,
       "unit": "résidences principales",
       "year": 2023,
       "source": "insee_logement_2023",
-      "denominator": 13564.983909999999,
+      "denominator": 6797.0922500000015,
       "quality_flag": "ok"
      },
      "locataires_social": {
-      "value": 4883.4453300000005,
+      "value": 823.6165499999998,
       "unit": "résidences principales",
       "year": 2023,
       "source": "insee_logement_2023",
-      "denominator": 13564.983909999999,
+      "denominator": 6797.0922500000015,
       "quality_flag": "ok"
      }
     },
     "vacance": {
      "taux_vacance_rp": {
-      "value": 8.200380295574584,
+      "value": 7.573960169169146,
       "unit": "%",
       "year": 2023,
       "source": "insee_logement_2023",
-      "denominator": 14900.162869999998,
+      "denominator": 7987.30765,
       "quality_flag": "ok"
      },
      "vacance_privee_longue_2025": {
-      "value": 454.0,
+      "value": 168.0,
       "unit": "logements",
       "year": 2025,
       "source": "lovac",
@@ -5701,7 +5726,7 @@
     },
     "social": {
      "rpls_count": {
-      "value": 5702.0,
+      "value": 915.0,
       "unit": "logements",
       "year": 2025,
       "source": "rpls",
@@ -5709,41 +5734,41 @@
       "quality_flag": "ok"
      },
      "part_rpls_residences_principales": {
-      "value": 42.03469785022399,
+      "value": 13.46163868821995,
       "unit": "%",
       "year": 2025,
       "source": "rpls+insee_logement_2023",
-      "denominator": 13564.983909999999,
+      "denominator": 6797.0922500000015,
       "quality_flag": "ok"
      },
      "part_financement_tres_social": {
-      "value": 6.383725008768853,
+      "value": 14.098360655737704,
       "unit": "%",
       "year": 2025,
       "source": "rpls",
-      "denominator": 5702.0,
+      "denominator": 915.0,
       "quality_flag": "ok"
      },
      "part_financement_social": {
-      "value": 74.64047702560505,
+      "value": 67.43169398907104,
       "unit": "%",
       "year": 2025,
       "source": "rpls",
-      "denominator": 5702.0,
+      "denominator": 915.0,
       "quality_flag": "ok"
      },
      "part_financement_intermediaire": {
-      "value": 5.945282357067695,
+      "value": 5.6830601092896185,
       "unit": "%",
       "year": 2025,
       "source": "rpls",
-      "denominator": 5702.0,
+      "denominator": 915.0,
       "quality_flag": "ok"
      }
     },
     "construction": {
      "autorises_5ans": {
-      "value": 2310.0,
+      "value": 153.0,
       "unit": "logements",
       "year": "2021-2025",
       "source": "sitadel3",
@@ -5751,7 +5776,7 @@
       "quality_flag": "ok"
      },
      "commences_5ans": {
-      "value": 1586.0,
+      "value": 161.0,
       "unit": "logements",
       "year": "2021-2025",
       "source": "sitadel3",
@@ -5761,29 +5786,29 @@
      "serie_annuelle": [
       {
        "annee": "2022",
-       "autorises": 661.0,
-       "commences": 667.0
+       "autorises": 93.0,
+       "commences": 48.0
       },
       {
        "annee": "2023",
-       "autorises": 1319.0,
-       "commences": 440.0
+       "autorises": 33.0,
+       "commences": 78.0
       },
       {
        "annee": "2024",
-       "autorises": 24.0,
-       "commences": 479.0
+       "autorises": 12.0,
+       "commences": 35.0
       },
       {
        "annee": "2025",
-       "autorises": 306.0,
+       "autorises": 15.0,
        "commences": 0.0
       }
      ]
     },
     "renovation": {
      "dpe_observes": {
-      "value": 5742.0,
+      "value": 3190.0,
       "unit": "diagnostics",
       "year": 2026,
       "source": "dpe_ademe",
@@ -5791,18 +5816,43 @@
       "quality_flag": "ok"
      },
      "dpe_fg_part": {
-      "value": 14.071752002786486,
+      "value": 16.551724137931036,
       "unit": "%",
       "year": 2026,
       "source": "dpe_ademe",
-      "denominator": 5742.0,
+      "denominator": 3190.0,
       "quality_flag": "ok"
      },
      "anah_programmes_actifs": []
     },
     "perimetre_partiel": false,
     "members_covered": [
-     "95063"
+     "95008",
+     "95011",
+     "95012",
+     "95024",
+     "95046",
+     "95101",
+     "95119",
+     "95139",
+     "95141",
+     "95150",
+     "95157",
+     "95270",
+     "95301",
+     "95309",
+     "95355",
+     "95379",
+     "95429",
+     "95462",
+     "95523",
+     "95541",
+     "95543",
+     "95554",
+     "95651",
+     "95656",
+     "95676",
+     "95690"
     ],
     "energie_chauffage": {
      "quality_flag": "ok",
@@ -5811,28 +5861,28 @@
      "repartition": [
       {
        "label": "Électricité",
-       "value": 3926.5,
-       "pct": 26.7
+       "value": 3238.6,
+       "pct": 46.5
       },
       {
        "label": "Gaz de ville / réseau de chaleur",
-       "value": 10016.2,
-       "pct": 68.2
+       "value": 1572.0,
+       "pct": 22.6
       },
       {
        "label": "Fioul (mazout)",
-       "value": 475.7,
-       "pct": 3.2
+       "value": 970.8,
+       "pct": 14.0
       },
       {
        "label": "Gaz en bouteille ou citerne",
-       "value": 53.6,
-       "pct": 0.4
+       "value": 190.6,
+       "pct": 2.7
       },
       {
        "label": "Autre (bois, solaire, géothermie…)",
-       "value": 220.0,
-       "pct": 1.5
+       "value": 986.0,
+       "pct": 14.2
       }
      ]
     },
@@ -5843,45 +5893,45 @@
      "repartition": [
       {
        "label": "Moins de 2 ans",
-       "value": 1731.5,
-       "pct": 11.8
+       "value": 618.0,
+       "pct": 8.9
       },
       {
        "label": "2 à 4 ans",
-       "value": 3878.7,
-       "pct": 26.4
+       "value": 1262.5,
+       "pct": 18.1
       },
       {
        "label": "5 à 9 ans",
-       "value": 3106.9,
-       "pct": 21.1
+       "value": 1353.3,
+       "pct": 19.4
       },
       {
        "label": "10 à 19 ans",
-       "value": 2580.0,
-       "pct": 17.6
+       "value": 1441.6,
+       "pct": 20.7
       },
       {
        "label": "20 à 29 ans",
-       "value": 1660.5,
-       "pct": 11.3
+       "value": 902.4,
+       "pct": 13.0
       },
       {
        "label": "30 ans ou plus",
-       "value": 1734.4,
-       "pct": 11.8
+       "value": 1380.2,
+       "pct": 19.8
       }
      ]
     },
     "nb_pieces_moyen": {
-     "value": 3.3,
+     "value": 4.5,
      "unit": "pièces",
      "annee": 2023,
      "source": "insee_dossier_complet",
      "quality_flag": "ok"
     },
     "part_avec_stationnement": {
-     "value": 65.4,
+     "value": 68.6,
      "unit": "%",
      "annee": 2023,
      "source": "insee_dossier_complet",
@@ -5890,115 +5940,115 @@
    },
    "emploi_mobilites": {
     "scope_note": "Champs calculés sur les actifs occupés résidents de 15 ans ou plus (Insee RP2023, fichier détail Mobilités professionnelles, poids IPONDI) — pas sur la population générale de la commune.",
-    "actifs_occupes_residents": 16915.1,
+    "actifs_occupes_residents": 7349.2,
     "profession": [
      {
       "label": "Agriculteur",
-      "value": 0.0,
-      "pct": 0.0
+      "value": 59.5,
+      "pct": 0.8
      },
      {
       "label": "Artisan, commerçant et chef d'entreprise",
-      "value": 718.0,
-      "pct": 4.2
+      "value": 489.2,
+      "pct": 6.7
      },
      {
       "label": "Cadres",
-      "value": 5297.5,
-      "pct": 31.3
+      "value": 1450.2,
+      "pct": 19.7
      },
      {
       "label": "Profession intermédiaire",
-      "value": 3553.3,
-      "pct": 21.0
+      "value": 2190.2,
+      "pct": 29.8
      },
      {
       "label": "Employé",
-      "value": 4846.7,
-      "pct": 28.7
+      "value": 1903.1,
+      "pct": 25.9
      },
      {
       "label": "Ouvrier",
-      "value": 2499.6,
-      "pct": 14.8
+      "value": 1256.9,
+      "pct": 17.1
      }
     ],
     "employment": [
      {
       "label": "Emploi stable",
-      "value": 13549.7,
-      "pct": 80.1
+      "value": 5694.4,
+      "pct": 77.5
      },
      {
       "label": "Contrat court / insertion",
-      "value": 2179.5,
-      "pct": 12.9
+      "value": 761.7,
+      "pct": 10.4
      },
      {
       "label": "Indépendant / employeur",
-      "value": 1186.0,
-      "pct": 7.0
+      "value": 893.1,
+      "pct": 12.2
      }
     ],
     "worktime": [
      {
       "label": "Temps complet",
-      "value": 14725.5,
-      "pct": 87.1
+      "value": 6455.6,
+      "pct": 87.8
      },
      {
       "label": "Temps partiel",
-      "value": 2189.7,
-      "pct": 12.9
+      "value": 893.6,
+      "pct": 12.2
      }
     ],
     "transport": [
      {
       "label": "Pas de transport",
-      "value": 297.6,
-      "pct": 1.8
+      "value": 335.5,
+      "pct": 4.6
      },
      {
       "label": "Marche à pied (ou rollers, patinette)",
-      "value": 1019.1,
-      "pct": 6.0
+      "value": 315.0,
+      "pct": 4.3
      },
      {
       "label": "Vélo (y compris à assistance électrique)",
-      "value": 480.5,
-      "pct": 2.8
+      "value": 24.3,
+      "pct": 0.3
      },
      {
       "label": "Deux-roues motorisé",
-      "value": 522.6,
-      "pct": 3.1
+      "value": 54.8,
+      "pct": 0.7
      },
      {
       "label": "Voiture, camion, fourgonnette",
-      "value": 5670.1,
-      "pct": 33.5
+      "value": 5892.3,
+      "pct": 80.2
      },
      {
       "label": "Transports en commun",
-      "value": 8925.2,
-      "pct": 52.8
+      "value": 727.3,
+      "pct": 9.9
      }
     ],
     "cars": [
      {
       "label": "Sans voiture",
-      "value": 3423.6,
-      "pct": 20.2
+      "value": 227.7,
+      "pct": 3.1
      },
      {
       "label": "Une voiture",
-      "value": 8947.6,
-      "pct": 52.9
+      "value": 2222.7,
+      "pct": 30.2
      },
      {
       "label": "Deux voitures ou plus",
-      "value": 4443.9,
-      "pct": 26.3
+      "value": 4861.7,
+      "pct": 66.2
      }
     ],
     "chomage_rp": {
@@ -6007,7 +6057,7 @@
      "source": "insee_dossier_complet",
      "scope_note": "Chômage au sens du recensement, population 15-64 ans — champ RP, distinct des actifs occupés résidents MOBPRO ci-dessus.",
      "taux_chomage_15_64": {
-      "value": 13.6,
+      "value": 10.0,
       "unit": "%",
       "quality_flag": "ok",
       "source": "insee_dossier_complet"
@@ -6020,19 +6070,19 @@
      "note": "Salaire net mensuel moyen en équivalent temps plein (EQTP).",
      "par_sexe": {
       "ensemble": {
-       "value": 3618.0,
+       "value": 2327.0,
        "year": 2024,
        "source": "insee_dossier_complet",
        "quality_flag": "ok"
       },
       "hommes": {
-       "value": 3853.0,
+       "value": 2384.0,
        "year": 2024,
        "source": "insee_dossier_complet",
        "quality_flag": "ok"
       },
       "femmes": {
-       "value": 3176.0,
+       "value": 2249.0,
        "year": 2024,
        "source": "insee_dossier_complet",
        "quality_flag": "ok"
@@ -6041,19 +6091,19 @@
      "par_csp": [
       {
        "label": "Cadres",
-       "value": 5824.0
+       "value": 3437.0
       },
       {
        "label": "Professions intermédiaires",
-       "value": 2944.0
+       "value": 2607.0
       },
       {
        "label": "Employés",
-       "value": 1989.0
+       "value": 2023.0
       },
       {
        "label": "Ouvriers",
-       "value": 1814.0
+       "value": 2166.0
       }
      ]
     }
@@ -6063,39 +6113,39 @@
     "diploma_actifs_occupes": [
      {
       "label": "Sans diplôme",
-      "value": 2142.6,
-      "pct": 12.7
+      "value": 642.9,
+      "pct": 8.7
      },
      {
       "label": "Brevet",
-      "value": 495.2,
-      "pct": 2.9
+      "value": 256.9,
+      "pct": 3.5
      },
      {
       "label": "CAP-BEP",
-      "value": 2670.4,
-      "pct": 15.8
+      "value": 1522.6,
+      "pct": 20.7
      },
      {
       "label": "Baccalauréat",
-      "value": 2796.3,
-      "pct": 16.5
+      "value": 1796.3,
+      "pct": 24.4
      },
      {
       "label": "Bac+2",
-      "value": 1800.1,
-      "pct": 10.6
+      "value": 1095.4,
+      "pct": 14.9
      },
      {
       "label": "Bac+3 ou plus",
-      "value": 7010.4,
-      "pct": 41.4
+      "value": 2035.0,
+      "pct": 27.7
      }
     ]
    },
    "habitants": {
     "population_totale": {
-     "value": 36434,
+     "value": 16528,
      "year": 2023,
      "source": "insee_rp_population",
      "quality_flag": "ok"
@@ -6107,30 +6157,30 @@
      "tranches": [
       {
        "label": "Moins de 20 ans",
-       "value": 10089.6,
-       "pct": 27.7
+       "value": 4041.6,
+       "pct": 24.5
       },
       {
        "label": "20 à 64 ans",
-       "value": 21949.6,
-       "pct": 60.2
+       "value": 9365.6,
+       "pct": 56.7
       },
       {
        "label": "65 ans ou plus",
-       "value": 4394.8,
-       "pct": 12.1
+       "value": 3120.8,
+       "pct": 18.9
       }
      ]
     },
     "revenus_pauvrete": {
      "niveau_vie_median": {
-      "value": 23780.0,
+      "value": 28720.0,
       "year": 2023,
       "source": "insee_dossier_complet",
       "quality_flag": "ok"
      },
      "taux_pauvrete": {
-      "value": 23.4,
+      "value": 10.0,
       "year": 2023,
       "source": "insee_dossier_complet",
       "quality_flag": "ok"
@@ -6141,29 +6191,29 @@
      "annee": 2023,
      "source": "insee_dossier_complet",
      "nombre_familles": {
-      "value": 9644.89079,
+      "value": 4616.63522,
       "quality_flag": "ok"
      },
      "repartition": [
       {
        "label": "Couple sans enfant",
-       "value": 2773.2,
-       "pct": 28.8
+       "value": 1762.2,
+       "pct": 38.2
       },
       {
        "label": "Couple avec enfant(s)",
-       "value": 4664.9,
-       "pct": 48.4
+       "value": 2051.2,
+       "pct": 44.4
       },
       {
        "label": "Père seul avec enfant(s)",
-       "value": 284.8,
-       "pct": 3.0
+       "value": 144.1,
+       "pct": 3.1
       },
       {
        "label": "Mère seule avec enfant(s)",
-       "value": 1922.0,
-       "pct": 19.9
+       "value": 659.2,
+       "pct": 14.3
       }
      ]
     },
@@ -6175,38 +6225,38 @@
      "repartition": [
       {
        "label": "Aucun diplôme",
-       "value": 5955.9,
-       "pct": 23.9
+       "value": 2170.5,
+       "pct": 17.7
       },
       {
        "label": "Brevet des collèges",
-       "value": 1042.6,
-       "pct": 4.2
+       "value": 639.5,
+       "pct": 5.2
       },
       {
        "label": "CAP, BEP",
-       "value": 4533.1,
-       "pct": 18.2
+       "value": 2951.6,
+       "pct": 24.0
       },
       {
        "label": "Baccalauréat",
-       "value": 4059.2,
-       "pct": 16.3
+       "value": 2504.8,
+       "pct": 20.4
       },
       {
        "label": "Bac+2",
-       "value": 2210.9,
-       "pct": 8.9
+       "value": 1487.8,
+       "pct": 12.1
       },
       {
        "label": "Licence (bac+3/+4)",
-       "value": 2249.1,
-       "pct": 9.0
+       "value": 1260.4,
+       "pct": 10.3
       },
       {
        "label": "Bac+5 ou plus",
-       "value": 4867.7,
-       "pct": 19.5
+       "value": 1261.0,
+       "pct": 10.3
       }
      ]
     },
@@ -6218,33 +6268,33 @@
      "repartition": [
       {
        "label": "Célibataire",
-       "value": 9663.2,
-       "pct": 33.8
+       "value": 3766.2,
+       "pct": 27.8
       },
       {
        "label": "Marié",
-       "value": 12216.4,
-       "pct": 42.7
+       "value": 5583.5,
+       "pct": 41.2
       },
       {
        "label": "En concubinage, union libre",
-       "value": 2659.8,
-       "pct": 9.3
+       "value": 1601.1,
+       "pct": 11.8
       },
       {
        "label": "Pacsé",
-       "value": 954.7,
-       "pct": 3.3
+       "value": 957.7,
+       "pct": 7.1
       },
       {
        "label": "Divorcé",
-       "value": 1757.8,
-       "pct": 6.1
+       "value": 869.8,
+       "pct": 6.4
       },
       {
        "label": "Veuf",
-       "value": 1341.2,
-       "pct": 4.7
+       "value": 775.2,
+       "pct": 5.7
       }
      ]
     },
@@ -6256,33 +6306,33 @@
      "par_tranche": [
       {
        "label": "2-5 ans",
-       "value": 1635.0,
-       "pct": 71.5
+       "value": 526.7,
+       "pct": 75.4
       },
       {
        "label": "6-10 ans",
-       "value": 2609.6,
-       "pct": 97.9
+       "value": 1027.5,
+       "pct": 97.1
       },
       {
        "label": "11-14 ans",
-       "value": 1706.6,
-       "pct": 97.8
+       "value": 890.3,
+       "pct": 97.6
       },
       {
        "label": "15-17 ans",
-       "value": 1291.5,
-       "pct": 96.1
+       "value": 674.8,
+       "pct": 94.1
       },
       {
        "label": "18-24 ans",
-       "value": 1808.3,
-       "pct": 57.5
+       "value": 473.9,
+       "pct": 44.2
       },
       {
        "label": "25-29 ans",
-       "value": 282.4,
-       "pct": 9.7
+       "value": 28.7,
+       "pct": 3.7
       }
      ]
     },
@@ -6294,23 +6344,23 @@
      "repartition": [
       {
        "label": "N'a pas déménagé",
-       "value": 32275.4,
-       "pct": 90.1
+       "value": 15079.7,
+       "pct": 92.2
       },
       {
        "label": "A déménagé dans la commune",
-       "value": 975.8,
-       "pct": 2.7
+       "value": 255.5,
+       "pct": 1.6
       },
       {
        "label": "Vient d'une autre commune du département",
-       "value": 485.9,
-       "pct": 1.4
+       "value": 546.3,
+       "pct": 3.3
       },
       {
        "label": "Vient d'ailleurs (autre département/pays)",
-       "value": 2070.4,
-       "pct": 5.8
+       "value": 477.6,
+       "pct": 2.9
       }
      ]
     },
@@ -6322,28 +6372,28 @@
      "repartition": [
       {
        "label": "0 enfant",
-       "value": 3654.6,
-       "pct": 37.9
+       "value": 2076.8,
+       "pct": 45.0
       },
       {
        "label": "1 enfant",
-       "value": 2529.1,
-       "pct": 26.2
+       "value": 1059.3,
+       "pct": 22.9
       },
       {
        "label": "2 enfants",
-       "value": 2142.5,
-       "pct": 22.2
+       "value": 1037.8,
+       "pct": 22.5
       },
       {
        "label": "3 enfants",
-       "value": 969.7,
-       "pct": 10.1
+       "value": 322.4,
+       "pct": 7.0
       },
       {
        "label": "4 enfants ou plus",
-       "value": 348.9,
-       "pct": 3.6
+       "value": 120.3,
+       "pct": 2.6
       }
      ]
     },
@@ -6355,43 +6405,43 @@
      "repartition": [
       {
        "label": "Cadres et professions intellectuelles supérieures",
-       "value": 5482.8,
-       "pct": 19.2
+       "value": 1560.6,
+       "pct": 11.5
       },
       {
        "label": "Professions intermédiaires",
-       "value": 3930.1,
-       "pct": 13.7
+       "value": 2389.1,
+       "pct": 17.6
       },
       {
        "label": "Employés",
-       "value": 5610.8,
-       "pct": 19.6
+       "value": 2131.2,
+       "pct": 15.7
       },
       {
        "label": "Ouvriers",
-       "value": 2992.8,
-       "pct": 10.5
+       "value": 1484.4,
+       "pct": 11.0
       },
       {
        "label": "Artisans, commerçants, chefs d'entreprise",
-       "value": 784.5,
-       "pct": 2.7
+       "value": 529.3,
+       "pct": 3.9
       },
       {
        "label": "Agriculteurs",
-       "value": 0.0,
-       "pct": 0.0
+       "value": 59.5,
+       "pct": 0.4
       },
       {
        "label": "Retraités",
-       "value": 4582.3,
-       "pct": 16.0
+       "value": 3464.3,
+       "pct": 25.6
       },
       {
        "label": "Autres inactifs (dont étudiants)",
-       "value": 5353.5,
-       "pct": 18.7
+       "value": 1921.0,
+       "pct": 14.2
       }
      ]
     }
@@ -6399,13 +6449,13 @@
    "economie_equipements": {
     "entreprises": {
      "etablissements_actifs": {
-      "value": 2697.0,
+      "value": 1419.0,
       "year": 2024,
       "source": "insee_dossier_complet",
       "quality_flag": "ok"
      },
      "emplois_salaries": {
-      "value": 19838.0,
+      "value": 3728.0,
       "unit": "emplois",
       "annee": 2024,
       "source": "insee_dossier_complet",
@@ -6416,80 +6466,80 @@
      "secteurs": [
       {
        "label": "Commerce, transports, hébergement-restauration",
-       "value": 838.0,
-       "pct": 31.1
+       "value": 310.0,
+       "pct": 21.8
       },
       {
        "label": "Administration, enseignement, santé, action sociale",
-       "value": 224.0,
-       "pct": 8.3
+       "value": 196.0,
+       "pct": 13.8
       },
       {
        "label": "Activités spécialisées, scientifiques, services aux entreprises",
-       "value": 479.0,
-       "pct": 17.8
+       "value": 276.0,
+       "pct": 19.5
       },
       {
        "label": "Autres activités de services",
-       "value": 181.0,
-       "pct": 6.7
+       "value": 180.0,
+       "pct": 12.7
       },
       {
        "label": "Construction",
-       "value": 322.0,
-       "pct": 11.9
+       "value": 174.0,
+       "pct": 12.3
       },
       {
        "label": "Industrie",
-       "value": 95.0,
-       "pct": 3.5
+       "value": 106.0,
+       "pct": 7.5
       },
       {
        "label": "Activités financières et d'assurance",
-       "value": 85.0,
-       "pct": 3.2
+       "value": 64.0,
+       "pct": 4.5
       },
       {
        "label": "Activités immobilières",
-       "value": 73.0,
-       "pct": 2.7
+       "value": 78.0,
+       "pct": 5.5
       },
       {
        "label": "Information et communication",
-       "value": 400.0,
-       "pct": 14.8
+       "value": 35.0,
+       "pct": 2.5
       }
      ],
      "par_taille": [
       {
        "label": "0 salarié",
-       "value": 121.0,
-       "pct": 13.1
+       "value": 58.0,
+       "pct": 10.8
       },
       {
        "label": "1 à 4 salariés",
-       "value": 451.0,
-       "pct": 48.9
+       "value": 318.0,
+       "pct": 59.3
       },
       {
        "label": "5 à 9 salariés",
-       "value": 165.0,
-       "pct": 17.9
+       "value": 90.0,
+       "pct": 16.8
       },
       {
        "label": "10 à 19 salariés",
-       "value": 87.0,
-       "pct": 9.4
+       "value": 34.0,
+       "pct": 6.3
       },
       {
        "label": "20 à 49 salariés",
-       "value": 50.0,
-       "pct": 5.4
+       "value": 23.0,
+       "pct": 4.3
       },
       {
        "label": "50 salariés ou plus",
-       "value": 49.0,
-       "pct": 5.3
+       "value": 13.0,
+       "pct": 2.4
       }
      ],
      "par_taille_note": "Champ légèrement plus restreint que le total des établissements actifs (résultats sectoriels REE) : pourcentages calculés sur le total des tranches, pas sur le total ci-dessus."
@@ -6498,13 +6548,13 @@
      "annee": 2025,
      "quality_flag": "ok",
      "entreprises_2025": {
-      "value": 942.0,
+      "value": 252.0,
       "year": 2025,
       "source": "insee_dossier_complet",
       "quality_flag": "ok"
      },
      "etablissements_2025": {
-      "value": 1011.0,
+      "value": 279.0,
       "year": 2025,
       "source": "insee_dossier_complet",
       "quality_flag": "ok"
@@ -6513,13 +6563,13 @@
     "tourisme": {
      "hotels": {
       "etablissements": {
-       "value": 2.0,
+       "value": 4.0,
        "year": 2026,
        "source": "insee_dossier_complet",
        "quality_flag": "ok"
       },
       "places": {
-       "value": 194.0,
+       "value": 227.0,
        "year": 2026,
        "source": "insee_dossier_complet",
        "quality_flag": "ok"
@@ -6559,13 +6609,12 @@
      "annee": 2025,
      "denombrement": {
       "Supérette": {
-       "value": 1.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
+       "value": null,
+       "quality_flag": "missing",
+       "source": "insee_dossier_complet"
       },
       "Épicerie": {
-       "value": 15.0,
+       "value": 9.0,
        "year": 2025,
        "source": "insee_dossier_complet",
        "quality_flag": "ok"
@@ -6582,94 +6631,93 @@
        "quality_flag": "ok"
       },
       "Boulangerie-pâtisserie": {
-       "value": 24.0,
+       "value": 5.0,
        "year": 2025,
        "source": "insee_dossier_complet",
        "quality_flag": "ok"
       },
       "Station-service": {
-       "value": 2.0,
+       "value": 3.0,
        "year": 2025,
        "source": "insee_dossier_complet",
        "quality_flag": "ok"
       },
       "Station de recharge de véhicules électriques": {
-       "value": 7.0,
+       "value": 8.0,
        "year": 2025,
        "source": "insee_dossier_complet",
        "quality_flag": "ok"
       },
       "Coiffure": {
-       "value": 38.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "Médecin généraliste": {
-       "value": 11.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "Pharmacie": {
-       "value": 10.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "Chirurgien-dentiste": {
        "value": 12.0,
        "year": 2025,
        "source": "insee_dossier_complet",
        "quality_flag": "ok"
       },
-      "Masseur-kinésithérapeute": {
+      "Médecin généraliste": {
        "value": 10.0,
        "year": 2025,
        "source": "insee_dossier_complet",
        "quality_flag": "ok"
       },
+      "Pharmacie": {
+       "value": 4.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "Chirurgien-dentiste": {
+       "value": 4.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "Masseur-kinésithérapeute": {
+       "value": 12.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
       "Infirmier": {
-       "value": 8.0,
+       "value": 20.0,
        "year": 2025,
        "source": "insee_dossier_complet",
        "quality_flag": "ok"
       },
       "Psychologue": {
-       "value": 6.0,
+       "value": 5.0,
        "year": 2025,
        "source": "insee_dossier_complet",
        "quality_flag": "ok"
       },
       "École maternelle": {
-       "value": 8.0,
+       "value": 4.0,
        "year": 2025,
        "source": "insee_dossier_complet",
        "quality_flag": "ok"
       },
       "École primaire": {
-       "value": 1.0,
+       "value": 10.0,
        "year": 2025,
        "source": "insee_dossier_complet",
        "quality_flag": "ok"
       },
       "École élémentaire": {
-       "value": 8.0,
+       "value": 11.0,
        "year": 2025,
        "source": "insee_dossier_complet",
        "quality_flag": "ok"
       },
       "Collège": {
-       "value": 2.0,
+       "value": 4.0,
        "year": 2025,
        "source": "insee_dossier_complet",
        "quality_flag": "ok"
       },
       "Lycée général et/ou technologique": {
-       "value": 1.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
+       "value": null,
+       "quality_flag": "missing",
+       "source": "insee_dossier_complet"
       },
       "Lycée d'enseignement professionnel": {
        "value": null,
@@ -6677,7 +6725,7 @@
        "source": "insee_dossier_complet"
       },
       "Bibliothèque": {
-       "value": 1.0,
+       "value": 4.0,
        "year": 2025,
        "source": "insee_dossier_complet",
        "quality_flag": "ok"
@@ -7845,6 +7893,2220 @@
    }
   }
  },
+ "249500489": {
+  "code": "249500489",
+  "name": "CC du Haut Val d’Oise",
+  "kind": "epci",
+  "special": false,
+  "members": [
+   "95052",
+   "95058",
+   "95116",
+   "95134",
+   "95436",
+   "95452",
+   "95456",
+   "95487",
+   "95529"
+  ],
+  "themes": {
+   "logement": {
+    "parc": {
+     "total": {
+      "value": 16614.17079,
+      "unit": "logements",
+      "year": 2023,
+      "source": "insee_logement_2023",
+      "denominator": null,
+      "quality_flag": "ok"
+     },
+     "residences_principales": {
+      "value": 15524.168450000001,
+      "unit": "logements",
+      "year": 2023,
+      "source": "insee_logement_2023",
+      "denominator": null,
+      "quality_flag": "ok"
+     },
+     "logements_vacants_rp": {
+      "value": 935.76037,
+      "unit": "logements",
+      "year": 2023,
+      "source": "insee_logement_2023",
+      "denominator": 16614.17079,
+      "quality_flag": "ok"
+     },
+     "maisons": {
+      "value": 8339.669679999999,
+      "unit": "logements",
+      "year": 2023,
+      "source": "insee_logement_2023",
+      "denominator": 15524.168450000001,
+      "quality_flag": "ok"
+     },
+     "appartements": {
+      "value": 6999.266629999999,
+      "unit": "logements",
+      "year": 2023,
+      "source": "insee_logement_2023",
+      "denominator": 15524.168450000001,
+      "quality_flag": "ok"
+     },
+     "part_avant_1971": {
+      "value": 34.41561846577358,
+      "unit": "%",
+      "year": 2023,
+      "source": "insee_logement_2023",
+      "denominator": null,
+      "quality_flag": "ok"
+     }
+    },
+    "occupation": {
+     "proprietaires": {
+      "value": 8785.937160000001,
+      "unit": "résidences principales",
+      "year": 2023,
+      "source": "insee_logement_2023",
+      "denominator": 15524.168450000001,
+      "quality_flag": "ok"
+     },
+     "locataires_prive": {
+      "value": 2637.27438,
+      "unit": "résidences principales",
+      "year": 2023,
+      "source": "insee_logement_2023",
+      "denominator": 15524.168450000001,
+      "quality_flag": "ok"
+     },
+     "locataires_social": {
+      "value": 3705.8266700000004,
+      "unit": "résidences principales",
+      "year": 2023,
+      "source": "insee_logement_2023",
+      "denominator": 15524.168450000001,
+      "quality_flag": "ok"
+     }
+    },
+    "vacance": {
+     "taux_vacance_rp": {
+      "value": 5.632302579694379,
+      "unit": "%",
+      "year": 2023,
+      "source": "insee_logement_2023",
+      "denominator": 16614.17079,
+      "quality_flag": "ok"
+     },
+     "vacance_privee_longue_2025": {
+      "value": 348.0,
+      "unit": "logements",
+      "year": 2025,
+      "source": "lovac",
+      "denominator": null,
+      "quality_flag": "ok"
+     },
+     "rupture_serie": "Rupture méthodologique en 2023 (bascule GMBI) puis rupture de production en 2025 : ne pas tracer de tendance continue sans annotation."
+    },
+    "social": {
+     "rpls_count": {
+      "value": 4077.0,
+      "unit": "logements",
+      "year": 2025,
+      "source": "rpls",
+      "denominator": null,
+      "quality_flag": "ok"
+     },
+     "part_rpls_residences_principales": {
+      "value": 26.26227622517198,
+      "unit": "%",
+      "year": 2025,
+      "source": "rpls+insee_logement_2023",
+      "denominator": 15524.168450000001,
+      "quality_flag": "ok"
+     },
+     "part_financement_tres_social": {
+      "value": 4.831984302182978,
+      "unit": "%",
+      "year": 2025,
+      "source": "rpls",
+      "denominator": 4077.0,
+      "quality_flag": "ok"
+     },
+     "part_financement_social": {
+      "value": 61.172430708854556,
+      "unit": "%",
+      "year": 2025,
+      "source": "rpls",
+      "denominator": 4077.0,
+      "quality_flag": "ok"
+     },
+     "part_financement_intermediaire": {
+      "value": 12.901643365219522,
+      "unit": "%",
+      "year": 2025,
+      "source": "rpls",
+      "denominator": 4077.0,
+      "quality_flag": "ok"
+     }
+    },
+    "construction": {
+     "autorises_5ans": {
+      "value": 1049.0,
+      "unit": "logements",
+      "year": "2021-2025",
+      "source": "sitadel3",
+      "denominator": null,
+      "quality_flag": "ok"
+     },
+     "commences_5ans": {
+      "value": 573.0,
+      "unit": "logements",
+      "year": "2021-2025",
+      "source": "sitadel3",
+      "denominator": null,
+      "quality_flag": "ok"
+     },
+     "serie_annuelle": [
+      {
+       "annee": "2022",
+       "autorises": 283.0,
+       "commences": 229.0
+      },
+      {
+       "annee": "2023",
+       "autorises": 367.0,
+       "commences": 137.0
+      },
+      {
+       "annee": "2024",
+       "autorises": 223.0,
+       "commences": 207.0
+      },
+      {
+       "annee": "2025",
+       "autorises": 176.0,
+       "commences": 0.0
+      }
+     ]
+    },
+    "renovation": {
+     "dpe_observes": {
+      "value": 8404.0,
+      "unit": "diagnostics",
+      "year": 2026,
+      "source": "dpe_ademe",
+      "denominator": null,
+      "quality_flag": "ok"
+     },
+     "dpe_fg_part": {
+      "value": 6.996668253212755,
+      "unit": "%",
+      "year": 2026,
+      "source": "dpe_ademe",
+      "denominator": 8404.0,
+      "quality_flag": "ok"
+     },
+     "anah_programmes_actifs": [
+      {
+       "libelle": "OPAH CCHVO",
+       "type": "OPAH",
+       "fin": "2027-09-30"
+      },
+      {
+       "libelle": "OPAH RU PERSAN BEAUMONT SUR OISE",
+       "type": "OPAH-RU",
+       "fin": "2029-09-30"
+      }
+     ]
+    },
+    "perimetre_partiel": false,
+    "members_covered": [
+     "95052",
+     "95058",
+     "95116",
+     "95134",
+     "95436",
+     "95452",
+     "95456",
+     "95487",
+     "95529"
+    ],
+    "energie_chauffage": {
+     "quality_flag": "ok",
+     "annee": 2023,
+     "source": "insee_dossier_complet",
+     "repartition": [
+      {
+       "label": "Électricité",
+       "value": 6930.8,
+       "pct": 43.9
+      },
+      {
+       "label": "Gaz de ville / réseau de chaleur",
+       "value": 7264.9,
+       "pct": 46.1
+      },
+      {
+       "label": "Fioul (mazout)",
+       "value": 474.1,
+       "pct": 3.0
+      },
+      {
+       "label": "Gaz en bouteille ou citerne",
+       "value": 91.8,
+       "pct": 0.6
+      },
+      {
+       "label": "Autre (bois, solaire, géothermie…)",
+       "value": 1014.4,
+       "pct": 6.4
+      }
+     ]
+    },
+    "anciennete_emmenagement": {
+     "quality_flag": "ok",
+     "annee": 2023,
+     "source": "insee_dossier_complet",
+     "repartition": [
+      {
+       "label": "Moins de 2 ans",
+       "value": 1607.0,
+       "pct": 10.2
+      },
+      {
+       "label": "2 à 4 ans",
+       "value": 3352.0,
+       "pct": 21.2
+      },
+      {
+       "label": "5 à 9 ans",
+       "value": 3410.6,
+       "pct": 21.6
+      },
+      {
+       "label": "10 à 19 ans",
+       "value": 3308.3,
+       "pct": 21.0
+      },
+      {
+       "label": "20 à 29 ans",
+       "value": 1858.7,
+       "pct": 11.8
+      },
+      {
+       "label": "30 ans ou plus",
+       "value": 2239.5,
+       "pct": 14.2
+      }
+     ]
+    },
+    "nb_pieces_moyen": {
+     "value": 3.9,
+     "unit": "pièces",
+     "annee": 2023,
+     "source": "insee_dossier_complet",
+     "quality_flag": "ok"
+    },
+    "part_avec_stationnement": {
+     "value": 69.7,
+     "unit": "%",
+     "annee": 2023,
+     "source": "insee_dossier_complet",
+     "quality_flag": "ok"
+    }
+   },
+   "emploi_mobilites": {
+    "scope_note": "Champs calculés sur les actifs occupés résidents de 15 ans ou plus (Insee RP2023, fichier détail Mobilités professionnelles, poids IPONDI) — pas sur la population générale de la commune.",
+    "actifs_occupes_residents": 18014.5,
+    "profession": [
+     {
+      "label": "Agriculteur",
+      "value": 15.3,
+      "pct": 0.1
+     },
+     {
+      "label": "Artisan, commerçant et chef d'entreprise",
+      "value": 849.3,
+      "pct": 4.7
+     },
+     {
+      "label": "Cadres",
+      "value": 2642.7,
+      "pct": 14.7
+     },
+     {
+      "label": "Profession intermédiaire",
+      "value": 5540.4,
+      "pct": 30.8
+     },
+     {
+      "label": "Employé",
+      "value": 5582.3,
+      "pct": 31.0
+     },
+     {
+      "label": "Ouvrier",
+      "value": 3384.5,
+      "pct": 18.8
+     }
+    ],
+    "employment": [
+     {
+      "label": "Emploi stable",
+      "value": 14814.6,
+      "pct": 82.2
+     },
+     {
+      "label": "Contrat court / insertion",
+      "value": 1950.7,
+      "pct": 10.8
+     },
+     {
+      "label": "Indépendant / employeur",
+      "value": 1249.2,
+      "pct": 6.9
+     }
+    ],
+    "worktime": [
+     {
+      "label": "Temps complet",
+      "value": 16065.7,
+      "pct": 89.2
+     },
+     {
+      "label": "Temps partiel",
+      "value": 1948.8,
+      "pct": 10.8
+     }
+    ],
+    "transport": [
+     {
+      "label": "Pas de transport",
+      "value": 392.6,
+      "pct": 2.2
+     },
+     {
+      "label": "Marche à pied (ou rollers, patinette)",
+      "value": 897.6,
+      "pct": 5.0
+     },
+     {
+      "label": "Vélo (y compris à assistance électrique)",
+      "value": 224.2,
+      "pct": 1.2
+     },
+     {
+      "label": "Deux-roues motorisé",
+      "value": 111.6,
+      "pct": 0.6
+     },
+     {
+      "label": "Voiture, camion, fourgonnette",
+      "value": 11793.3,
+      "pct": 65.5
+     },
+     {
+      "label": "Transports en commun",
+      "value": 4595.2,
+      "pct": 25.5
+     }
+    ],
+    "cars": [
+     {
+      "label": "Sans voiture",
+      "value": 1321.4,
+      "pct": 7.3
+     },
+     {
+      "label": "Une voiture",
+      "value": 6993.8,
+      "pct": 38.8
+     },
+     {
+      "label": "Deux voitures ou plus",
+      "value": 9458.9,
+      "pct": 52.5
+     }
+    ],
+    "chomage_rp": {
+     "quality_flag": "ok",
+     "annee": 2023,
+     "source": "insee_dossier_complet",
+     "scope_note": "Chômage au sens du recensement, population 15-64 ans — champ RP, distinct des actifs occupés résidents MOBPRO ci-dessus.",
+     "taux_chomage_15_64": {
+      "value": 12.0,
+      "unit": "%",
+      "quality_flag": "ok",
+      "source": "insee_dossier_complet"
+     }
+    },
+    "salaires": {
+     "quality_flag": "ok",
+     "annee": 2023,
+     "source": "insee_dossier_complet",
+     "note": "Salaire net mensuel moyen en équivalent temps plein (EQTP).",
+     "par_sexe": {
+      "ensemble": {
+       "value": 2375.0,
+       "year": 2024,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "hommes": {
+       "value": 2452.0,
+       "year": 2024,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "femmes": {
+       "value": 2216.0,
+       "year": 2024,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      }
+     },
+     "par_csp": [
+      {
+       "label": "Cadres",
+       "value": 4241.0
+      },
+      {
+       "label": "Professions intermédiaires",
+       "value": 2612.0
+      },
+      {
+       "label": "Employés",
+       "value": 1905.0
+      },
+      {
+       "label": "Ouvriers",
+       "value": 2014.0
+      }
+     ]
+    }
+   },
+   "habitants_partiel": {
+    "diploma_scope_note": "Champs calculés sur les actifs occupés résidents de 15 ans ou plus (Insee RP2023, fichier détail Mobilités professionnelles, poids IPONDI) — pas sur la population générale de la commune.",
+    "diploma_actifs_occupes": [
+     {
+      "label": "Sans diplôme",
+      "value": 2499.3,
+      "pct": 13.9
+     },
+     {
+      "label": "Brevet",
+      "value": 710.7,
+      "pct": 3.9
+     },
+     {
+      "label": "CAP-BEP",
+      "value": 3980.4,
+      "pct": 22.1
+     },
+     {
+      "label": "Baccalauréat",
+      "value": 4290.9,
+      "pct": 23.8
+     },
+     {
+      "label": "Bac+2",
+      "value": 2441.9,
+      "pct": 13.6
+     },
+     {
+      "label": "Bac+3 ou plus",
+      "value": 4091.2,
+      "pct": 22.7
+     }
+    ]
+   },
+   "habitants": {
+    "population_totale": {
+     "value": 41284,
+     "year": 2023,
+     "source": "insee_rp_population",
+     "quality_flag": "ok"
+    },
+    "pyramide_ages": {
+     "quality_flag": "ok",
+     "annee": 2023,
+     "source": "insee_dossier_complet",
+     "tranches": [
+      {
+       "label": "Moins de 20 ans",
+       "value": 12332.6,
+       "pct": 29.9
+      },
+      {
+       "label": "20 à 64 ans",
+       "value": 23723.9,
+       "pct": 57.5
+      },
+      {
+       "label": "65 ans ou plus",
+       "value": 5227.5,
+       "pct": 12.7
+      }
+     ]
+    },
+    "revenus_pauvrete": {
+     "niveau_vie_median": {
+      "value": 25410.0,
+      "year": 2023,
+      "source": "insee_dossier_complet",
+      "quality_flag": "ok"
+     },
+     "taux_pauvrete": {
+      "value": 16.7,
+      "year": 2023,
+      "source": "insee_dossier_complet",
+      "quality_flag": "ok"
+     }
+    },
+    "structure_familles": {
+     "quality_flag": "ok",
+     "annee": 2023,
+     "source": "insee_dossier_complet",
+     "nombre_familles": {
+      "value": 10938.35648,
+      "quality_flag": "ok"
+     },
+     "repartition": [
+      {
+       "label": "Couple sans enfant",
+       "value": 3260.3,
+       "pct": 29.8
+      },
+      {
+       "label": "Couple avec enfant(s)",
+       "value": 5419.2,
+       "pct": 49.5
+      },
+      {
+       "label": "Père seul avec enfant(s)",
+       "value": 389.8,
+       "pct": 3.6
+      },
+      {
+       "label": "Mère seule avec enfant(s)",
+       "value": 1869.0,
+       "pct": 17.1
+      }
+     ]
+    },
+    "diplomes": {
+     "quality_flag": "ok",
+     "annee": 2023,
+     "source": "insee_dossier_complet",
+     "note": "Population non scolarisée de 15 ans ou plus.",
+     "repartition": [
+      {
+       "label": "Aucun diplôme",
+       "value": 6127.1,
+       "pct": 22.0
+      },
+      {
+       "label": "Brevet des collèges",
+       "value": 1517.3,
+       "pct": 5.4
+      },
+      {
+       "label": "CAP, BEP",
+       "value": 6908.5,
+       "pct": 24.8
+      },
+      {
+       "label": "Baccalauréat",
+       "value": 5599.7,
+       "pct": 20.1
+      },
+      {
+       "label": "Bac+2",
+       "value": 3086.2,
+       "pct": 11.1
+      },
+      {
+       "label": "Licence (bac+3/+4)",
+       "value": 2625.0,
+       "pct": 9.4
+      },
+      {
+       "label": "Bac+5 ou plus",
+       "value": 2041.7,
+       "pct": 7.3
+      }
+     ]
+    },
+    "statut_conjugal": {
+     "quality_flag": "ok",
+     "annee": 2023,
+     "source": "insee_dossier_complet",
+     "note": "Population de 15 ans ou plus.",
+     "repartition": [
+      {
+       "label": "Célibataire",
+       "value": 10492.5,
+       "pct": 32.9
+      },
+      {
+       "label": "Marié",
+       "value": 13004.2,
+       "pct": 40.7
+      },
+      {
+       "label": "En concubinage, union libre",
+       "value": 3568.0,
+       "pct": 11.2
+      },
+      {
+       "label": "Pacsé",
+       "value": 1641.7,
+       "pct": 5.1
+      },
+      {
+       "label": "Divorcé",
+       "value": 1775.5,
+       "pct": 5.6
+      },
+      {
+       "label": "Veuf",
+       "value": 1437.2,
+       "pct": 4.5
+      }
+     ]
+    },
+    "scolarisation": {
+     "quality_flag": "ok",
+     "annee": 2023,
+     "source": "insee_dossier_complet",
+     "note": "Taux de scolarisation par tranche d'âge.",
+     "par_tranche": [
+      {
+       "label": "2-5 ans",
+       "value": 1777.9,
+       "pct": 72.2
+      },
+      {
+       "label": "6-10 ans",
+       "value": 3108.1,
+       "pct": 98.1
+      },
+      {
+       "label": "11-14 ans",
+       "value": 2618.2,
+       "pct": 98.3
+      },
+      {
+       "label": "15-17 ans",
+       "value": 1875.0,
+       "pct": 95.6
+      },
+      {
+       "label": "18-24 ans",
+       "value": 1593.5,
+       "pct": 45.8
+      },
+      {
+       "label": "25-29 ans",
+       "value": 189.2,
+       "pct": 7.6
+      }
+     ]
+    },
+    "mobilite_residentielle": {
+     "quality_flag": "ok",
+     "annee": 2023,
+     "source": "insee_dossier_complet",
+     "note": "Lieu de résidence un an auparavant, population de 1 an ou plus.",
+     "repartition": [
+      {
+       "label": "N'a pas déménagé",
+       "value": 37250.9,
+       "pct": 91.5
+      },
+      {
+       "label": "A déménagé dans la commune",
+       "value": 807.5,
+       "pct": 2.0
+      },
+      {
+       "label": "Vient d'une autre commune du département",
+       "value": 1486.2,
+       "pct": 3.6
+      },
+      {
+       "label": "Vient d'ailleurs (autre département/pays)",
+       "value": 1179.0,
+       "pct": 2.9
+      }
+     ]
+    },
+    "nombre_enfants": {
+     "quality_flag": "ok",
+     "annee": 2023,
+     "source": "insee_dossier_complet",
+     "note": "Enfants de moins de 25 ans par famille.",
+     "repartition": [
+      {
+       "label": "0 enfant",
+       "value": 4161.9,
+       "pct": 38.0
+      },
+      {
+       "label": "1 enfant",
+       "value": 2523.2,
+       "pct": 23.1
+      },
+      {
+       "label": "2 enfants",
+       "value": 2472.1,
+       "pct": 22.6
+      },
+      {
+       "label": "3 enfants",
+       "value": 1260.8,
+       "pct": 11.5
+      },
+      {
+       "label": "4 enfants ou plus",
+       "value": 520.3,
+       "pct": 4.8
+      }
+     ]
+    },
+    "categorie_socioprofessionnelle": {
+     "quality_flag": "ok",
+     "annee": 2023,
+     "source": "insee_dossier_complet",
+     "note": "Population totale de 15 ans ou plus (actifs, retraités, inactifs) — pas seulement les actifs occupés (voir Emploi & Mobilités).",
+     "repartition": [
+      {
+       "label": "Cadres et professions intellectuelles supérieures",
+       "value": 2755.3,
+       "pct": 8.6
+      },
+      {
+       "label": "Professions intermédiaires",
+       "value": 5829.7,
+       "pct": 18.3
+      },
+      {
+       "label": "Employés",
+       "value": 6383.6,
+       "pct": 20.0
+      },
+      {
+       "label": "Ouvriers",
+       "value": 4082.5,
+       "pct": 12.8
+      },
+      {
+       "label": "Artisans, commerçants, chefs d'entreprise",
+       "value": 883.8,
+       "pct": 2.8
+      },
+      {
+       "label": "Agriculteurs",
+       "value": 19.5,
+       "pct": 0.1
+      },
+      {
+       "label": "Retraités",
+       "value": 6056.8,
+       "pct": 19.0
+      },
+      {
+       "label": "Autres inactifs (dont étudiants)",
+       "value": 6008.8,
+       "pct": 18.8
+      }
+     ]
+    }
+   },
+   "economie_equipements": {
+    "entreprises": {
+     "etablissements_actifs": {
+      "value": 2577.0,
+      "year": 2024,
+      "source": "insee_dossier_complet",
+      "quality_flag": "ok"
+     },
+     "emplois_salaries": {
+      "value": 10299.0,
+      "unit": "emplois",
+      "annee": 2024,
+      "source": "insee_dossier_complet",
+      "quality_flag": "ok",
+      "note": "Effectifs salariés présents fin décembre — champ résultats sectoriels REE, plus restreint que les établissements actifs."
+     },
+     "annee": 2024,
+     "secteurs": [
+      {
+       "label": "Commerce, transports, hébergement-restauration",
+       "value": 799.0,
+       "pct": 31.0
+      },
+      {
+       "label": "Administration, enseignement, santé, action sociale",
+       "value": 336.0,
+       "pct": 13.0
+      },
+      {
+       "label": "Activités spécialisées, scientifiques, services aux entreprises",
+       "value": 438.0,
+       "pct": 17.0
+      },
+      {
+       "label": "Autres activités de services",
+       "value": 233.0,
+       "pct": 9.0
+      },
+      {
+       "label": "Construction",
+       "value": 349.0,
+       "pct": 13.5
+      },
+      {
+       "label": "Industrie",
+       "value": 143.0,
+       "pct": 5.5
+      },
+      {
+       "label": "Activités financières et d'assurance",
+       "value": 71.0,
+       "pct": 2.8
+      },
+      {
+       "label": "Activités immobilières",
+       "value": 114.0,
+       "pct": 4.4
+      },
+      {
+       "label": "Information et communication",
+       "value": 94.0,
+       "pct": 3.6
+      }
+     ],
+     "par_taille": [
+      {
+       "label": "0 salarié",
+       "value": 74.0,
+       "pct": 8.2
+      },
+      {
+       "label": "1 à 4 salariés",
+       "value": 470.0,
+       "pct": 52.2
+      },
+      {
+       "label": "5 à 9 salariés",
+       "value": 171.0,
+       "pct": 19.0
+      },
+      {
+       "label": "10 à 19 salariés",
+       "value": 92.0,
+       "pct": 10.2
+      },
+      {
+       "label": "20 à 49 salariés",
+       "value": 55.0,
+       "pct": 6.1
+      },
+      {
+       "label": "50 salariés ou plus",
+       "value": 39.0,
+       "pct": 4.3
+      }
+     ],
+     "par_taille_note": "Champ légèrement plus restreint que le total des établissements actifs (résultats sectoriels REE) : pourcentages calculés sur le total des tranches, pas sur le total ci-dessus."
+    },
+    "creations": {
+     "annee": 2025,
+     "quality_flag": "ok",
+     "entreprises_2025": {
+      "value": 721.0,
+      "year": 2025,
+      "source": "insee_dossier_complet",
+      "quality_flag": "ok"
+     },
+     "etablissements_2025": {
+      "value": 774.0,
+      "year": 2025,
+      "source": "insee_dossier_complet",
+      "quality_flag": "ok"
+     }
+    },
+    "tourisme": {
+     "hotels": {
+      "etablissements": {
+       "value": 1.0,
+       "year": 2026,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "places": {
+       "value": 16.0,
+       "year": 2026,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      }
+     },
+     "campings": {
+      "etablissements": {
+       "value": 0.0,
+       "year": 2026,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "places": {
+       "value": 0.0,
+       "year": 2026,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      }
+     },
+     "autres_hebergements": {
+      "etablissements": {
+       "value": 0.0,
+       "year": 2026,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "places_lits": {
+       "value": 0.0,
+       "year": 2026,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      }
+     },
+     "annee": 2026
+    },
+    "equipements": {
+     "annee": 2025,
+     "denombrement": {
+      "Supérette": {
+       "value": 3.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "Épicerie": {
+       "value": 17.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "Hypermarché / grand magasin": {
+       "value": 2.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "Supermarché": {
+       "value": 5.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "Boulangerie-pâtisserie": {
+       "value": 10.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "Station-service": {
+       "value": 4.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "Station de recharge de véhicules électriques": {
+       "value": 13.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "Coiffure": {
+       "value": 44.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "Médecin généraliste": {
+       "value": 11.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "Pharmacie": {
+       "value": 7.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "Chirurgien-dentiste": {
+       "value": 12.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "Masseur-kinésithérapeute": {
+       "value": 25.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "Infirmier": {
+       "value": 34.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "Psychologue": {
+       "value": 14.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "École maternelle": {
+       "value": 8.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "École primaire": {
+       "value": 13.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "École élémentaire": {
+       "value": 8.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "Collège": {
+       "value": 5.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "Lycée général et/ou technologique": {
+       "value": 1.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "Lycée d'enseignement professionnel": {
+       "value": null,
+       "quality_flag": "missing",
+       "source": "insee_dossier_complet"
+      },
+      "Bibliothèque": {
+       "value": 4.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      }
+     }
+    }
+   }
+  }
+ },
+ "special-95063": {
+  "code": "special-95063",
+  "name": "Bezons",
+  "kind": "epci",
+  "special": true,
+  "members": [
+   "95063"
+  ],
+  "themes": {
+   "logement": {
+    "parc": {
+     "total": {
+      "value": 14900.162869999998,
+      "unit": "logements",
+      "year": 2023,
+      "source": "insee_logement_2023",
+      "denominator": null,
+      "quality_flag": "ok"
+     },
+     "residences_principales": {
+      "value": 13564.983909999999,
+      "unit": "logements",
+      "year": 2023,
+      "source": "insee_logement_2023",
+      "denominator": null,
+      "quality_flag": "ok"
+     },
+     "logements_vacants_rp": {
+      "value": 1221.8700200000003,
+      "unit": "logements",
+      "year": 2023,
+      "source": "insee_logement_2023",
+      "denominator": 14900.162869999998,
+      "quality_flag": "ok"
+     },
+     "maisons": {
+      "value": 3664.18075,
+      "unit": "logements",
+      "year": 2023,
+      "source": "insee_logement_2023",
+      "denominator": 13564.983909999999,
+      "quality_flag": "ok"
+     },
+     "appartements": {
+      "value": 9721.850910000001,
+      "unit": "logements",
+      "year": 2023,
+      "source": "insee_logement_2023",
+      "denominator": 13564.983909999999,
+      "quality_flag": "ok"
+     },
+     "part_avant_1971": {
+      "value": 38.97204121342744,
+      "unit": "%",
+      "year": 2023,
+      "source": "insee_logement_2023",
+      "denominator": null,
+      "quality_flag": "ok"
+     }
+    },
+    "occupation": {
+     "proprietaires": {
+      "value": 6105.019840000001,
+      "unit": "résidences principales",
+      "year": 2023,
+      "source": "insee_logement_2023",
+      "denominator": 13564.983909999999,
+      "quality_flag": "ok"
+     },
+     "locataires_prive": {
+      "value": 2836.61977,
+      "unit": "résidences principales",
+      "year": 2023,
+      "source": "insee_logement_2023",
+      "denominator": 13564.983909999999,
+      "quality_flag": "ok"
+     },
+     "locataires_social": {
+      "value": 4883.4453300000005,
+      "unit": "résidences principales",
+      "year": 2023,
+      "source": "insee_logement_2023",
+      "denominator": 13564.983909999999,
+      "quality_flag": "ok"
+     }
+    },
+    "vacance": {
+     "taux_vacance_rp": {
+      "value": 8.200380295574584,
+      "unit": "%",
+      "year": 2023,
+      "source": "insee_logement_2023",
+      "denominator": 14900.162869999998,
+      "quality_flag": "ok"
+     },
+     "vacance_privee_longue_2025": {
+      "value": 454.0,
+      "unit": "logements",
+      "year": 2025,
+      "source": "lovac",
+      "denominator": null,
+      "quality_flag": "ok"
+     },
+     "rupture_serie": "Rupture méthodologique en 2023 (bascule GMBI) puis rupture de production en 2025 : ne pas tracer de tendance continue sans annotation."
+    },
+    "social": {
+     "rpls_count": {
+      "value": 5702.0,
+      "unit": "logements",
+      "year": 2025,
+      "source": "rpls",
+      "denominator": null,
+      "quality_flag": "ok"
+     },
+     "part_rpls_residences_principales": {
+      "value": 42.03469785022399,
+      "unit": "%",
+      "year": 2025,
+      "source": "rpls+insee_logement_2023",
+      "denominator": 13564.983909999999,
+      "quality_flag": "ok"
+     },
+     "part_financement_tres_social": {
+      "value": 6.383725008768853,
+      "unit": "%",
+      "year": 2025,
+      "source": "rpls",
+      "denominator": 5702.0,
+      "quality_flag": "ok"
+     },
+     "part_financement_social": {
+      "value": 74.64047702560505,
+      "unit": "%",
+      "year": 2025,
+      "source": "rpls",
+      "denominator": 5702.0,
+      "quality_flag": "ok"
+     },
+     "part_financement_intermediaire": {
+      "value": 5.945282357067695,
+      "unit": "%",
+      "year": 2025,
+      "source": "rpls",
+      "denominator": 5702.0,
+      "quality_flag": "ok"
+     }
+    },
+    "construction": {
+     "autorises_5ans": {
+      "value": 2310.0,
+      "unit": "logements",
+      "year": "2021-2025",
+      "source": "sitadel3",
+      "denominator": null,
+      "quality_flag": "ok"
+     },
+     "commences_5ans": {
+      "value": 1586.0,
+      "unit": "logements",
+      "year": "2021-2025",
+      "source": "sitadel3",
+      "denominator": null,
+      "quality_flag": "ok"
+     },
+     "serie_annuelle": [
+      {
+       "annee": "2022",
+       "autorises": 661.0,
+       "commences": 667.0
+      },
+      {
+       "annee": "2023",
+       "autorises": 1319.0,
+       "commences": 440.0
+      },
+      {
+       "annee": "2024",
+       "autorises": 24.0,
+       "commences": 479.0
+      },
+      {
+       "annee": "2025",
+       "autorises": 306.0,
+       "commences": 0.0
+      }
+     ]
+    },
+    "renovation": {
+     "dpe_observes": {
+      "value": 5742.0,
+      "unit": "diagnostics",
+      "year": 2026,
+      "source": "dpe_ademe",
+      "denominator": null,
+      "quality_flag": "ok"
+     },
+     "dpe_fg_part": {
+      "value": 14.071752002786486,
+      "unit": "%",
+      "year": 2026,
+      "source": "dpe_ademe",
+      "denominator": 5742.0,
+      "quality_flag": "ok"
+     },
+     "anah_programmes_actifs": []
+    },
+    "perimetre_partiel": false,
+    "members_covered": [
+     "95063"
+    ],
+    "energie_chauffage": {
+     "quality_flag": "ok",
+     "annee": 2023,
+     "source": "insee_dossier_complet",
+     "repartition": [
+      {
+       "label": "Électricité",
+       "value": 3926.5,
+       "pct": 26.7
+      },
+      {
+       "label": "Gaz de ville / réseau de chaleur",
+       "value": 10016.2,
+       "pct": 68.2
+      },
+      {
+       "label": "Fioul (mazout)",
+       "value": 475.7,
+       "pct": 3.2
+      },
+      {
+       "label": "Gaz en bouteille ou citerne",
+       "value": 53.6,
+       "pct": 0.4
+      },
+      {
+       "label": "Autre (bois, solaire, géothermie…)",
+       "value": 220.0,
+       "pct": 1.5
+      }
+     ]
+    },
+    "anciennete_emmenagement": {
+     "quality_flag": "ok",
+     "annee": 2023,
+     "source": "insee_dossier_complet",
+     "repartition": [
+      {
+       "label": "Moins de 2 ans",
+       "value": 1731.5,
+       "pct": 11.8
+      },
+      {
+       "label": "2 à 4 ans",
+       "value": 3878.7,
+       "pct": 26.4
+      },
+      {
+       "label": "5 à 9 ans",
+       "value": 3106.9,
+       "pct": 21.1
+      },
+      {
+       "label": "10 à 19 ans",
+       "value": 2580.0,
+       "pct": 17.6
+      },
+      {
+       "label": "20 à 29 ans",
+       "value": 1660.5,
+       "pct": 11.3
+      },
+      {
+       "label": "30 ans ou plus",
+       "value": 1734.4,
+       "pct": 11.8
+      }
+     ]
+    },
+    "nb_pieces_moyen": {
+     "value": 3.3,
+     "unit": "pièces",
+     "annee": 2023,
+     "source": "insee_dossier_complet",
+     "quality_flag": "ok"
+    },
+    "part_avec_stationnement": {
+     "value": 65.4,
+     "unit": "%",
+     "annee": 2023,
+     "source": "insee_dossier_complet",
+     "quality_flag": "ok"
+    }
+   },
+   "emploi_mobilites": {
+    "scope_note": "Champs calculés sur les actifs occupés résidents de 15 ans ou plus (Insee RP2023, fichier détail Mobilités professionnelles, poids IPONDI) — pas sur la population générale de la commune.",
+    "actifs_occupes_residents": 16915.1,
+    "profession": [
+     {
+      "label": "Agriculteur",
+      "value": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Artisan, commerçant et chef d'entreprise",
+      "value": 718.0,
+      "pct": 4.2
+     },
+     {
+      "label": "Cadres",
+      "value": 5297.5,
+      "pct": 31.3
+     },
+     {
+      "label": "Profession intermédiaire",
+      "value": 3553.3,
+      "pct": 21.0
+     },
+     {
+      "label": "Employé",
+      "value": 4846.7,
+      "pct": 28.7
+     },
+     {
+      "label": "Ouvrier",
+      "value": 2499.6,
+      "pct": 14.8
+     }
+    ],
+    "employment": [
+     {
+      "label": "Emploi stable",
+      "value": 13549.7,
+      "pct": 80.1
+     },
+     {
+      "label": "Contrat court / insertion",
+      "value": 2179.5,
+      "pct": 12.9
+     },
+     {
+      "label": "Indépendant / employeur",
+      "value": 1186.0,
+      "pct": 7.0
+     }
+    ],
+    "worktime": [
+     {
+      "label": "Temps complet",
+      "value": 14725.5,
+      "pct": 87.1
+     },
+     {
+      "label": "Temps partiel",
+      "value": 2189.7,
+      "pct": 12.9
+     }
+    ],
+    "transport": [
+     {
+      "label": "Pas de transport",
+      "value": 297.6,
+      "pct": 1.8
+     },
+     {
+      "label": "Marche à pied (ou rollers, patinette)",
+      "value": 1019.1,
+      "pct": 6.0
+     },
+     {
+      "label": "Vélo (y compris à assistance électrique)",
+      "value": 480.5,
+      "pct": 2.8
+     },
+     {
+      "label": "Deux-roues motorisé",
+      "value": 522.6,
+      "pct": 3.1
+     },
+     {
+      "label": "Voiture, camion, fourgonnette",
+      "value": 5670.1,
+      "pct": 33.5
+     },
+     {
+      "label": "Transports en commun",
+      "value": 8925.2,
+      "pct": 52.8
+     }
+    ],
+    "cars": [
+     {
+      "label": "Sans voiture",
+      "value": 3423.6,
+      "pct": 20.2
+     },
+     {
+      "label": "Une voiture",
+      "value": 8947.6,
+      "pct": 52.9
+     },
+     {
+      "label": "Deux voitures ou plus",
+      "value": 4443.9,
+      "pct": 26.3
+     }
+    ],
+    "chomage_rp": {
+     "quality_flag": "ok",
+     "annee": 2023,
+     "source": "insee_dossier_complet",
+     "scope_note": "Chômage au sens du recensement, population 15-64 ans — champ RP, distinct des actifs occupés résidents MOBPRO ci-dessus.",
+     "taux_chomage_15_64": {
+      "value": 13.6,
+      "unit": "%",
+      "quality_flag": "ok",
+      "source": "insee_dossier_complet"
+     }
+    },
+    "salaires": {
+     "quality_flag": "ok",
+     "annee": 2023,
+     "source": "insee_dossier_complet",
+     "note": "Salaire net mensuel moyen en équivalent temps plein (EQTP).",
+     "par_sexe": {
+      "ensemble": {
+       "value": 3618.0,
+       "year": 2024,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "hommes": {
+       "value": 3853.0,
+       "year": 2024,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "femmes": {
+       "value": 3176.0,
+       "year": 2024,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      }
+     },
+     "par_csp": [
+      {
+       "label": "Cadres",
+       "value": 5824.0
+      },
+      {
+       "label": "Professions intermédiaires",
+       "value": 2944.0
+      },
+      {
+       "label": "Employés",
+       "value": 1989.0
+      },
+      {
+       "label": "Ouvriers",
+       "value": 1814.0
+      }
+     ]
+    }
+   },
+   "habitants_partiel": {
+    "diploma_scope_note": "Champs calculés sur les actifs occupés résidents de 15 ans ou plus (Insee RP2023, fichier détail Mobilités professionnelles, poids IPONDI) — pas sur la population générale de la commune.",
+    "diploma_actifs_occupes": [
+     {
+      "label": "Sans diplôme",
+      "value": 2142.6,
+      "pct": 12.7
+     },
+     {
+      "label": "Brevet",
+      "value": 495.2,
+      "pct": 2.9
+     },
+     {
+      "label": "CAP-BEP",
+      "value": 2670.4,
+      "pct": 15.8
+     },
+     {
+      "label": "Baccalauréat",
+      "value": 2796.3,
+      "pct": 16.5
+     },
+     {
+      "label": "Bac+2",
+      "value": 1800.1,
+      "pct": 10.6
+     },
+     {
+      "label": "Bac+3 ou plus",
+      "value": 7010.4,
+      "pct": 41.4
+     }
+    ]
+   },
+   "habitants": {
+    "population_totale": {
+     "value": 36434,
+     "year": 2023,
+     "source": "insee_rp_population",
+     "quality_flag": "ok"
+    },
+    "pyramide_ages": {
+     "quality_flag": "ok",
+     "annee": 2023,
+     "source": "insee_dossier_complet",
+     "tranches": [
+      {
+       "label": "Moins de 20 ans",
+       "value": 10089.6,
+       "pct": 27.7
+      },
+      {
+       "label": "20 à 64 ans",
+       "value": 21949.6,
+       "pct": 60.2
+      },
+      {
+       "label": "65 ans ou plus",
+       "value": 4394.8,
+       "pct": 12.1
+      }
+     ]
+    },
+    "revenus_pauvrete": {
+     "niveau_vie_median": {
+      "value": 23780.0,
+      "year": 2023,
+      "source": "insee_dossier_complet",
+      "quality_flag": "ok"
+     },
+     "taux_pauvrete": {
+      "value": 23.4,
+      "year": 2023,
+      "source": "insee_dossier_complet",
+      "quality_flag": "ok"
+     }
+    },
+    "structure_familles": {
+     "quality_flag": "ok",
+     "annee": 2023,
+     "source": "insee_dossier_complet",
+     "nombre_familles": {
+      "value": 9644.89079,
+      "quality_flag": "ok"
+     },
+     "repartition": [
+      {
+       "label": "Couple sans enfant",
+       "value": 2773.2,
+       "pct": 28.8
+      },
+      {
+       "label": "Couple avec enfant(s)",
+       "value": 4664.9,
+       "pct": 48.4
+      },
+      {
+       "label": "Père seul avec enfant(s)",
+       "value": 284.8,
+       "pct": 3.0
+      },
+      {
+       "label": "Mère seule avec enfant(s)",
+       "value": 1922.0,
+       "pct": 19.9
+      }
+     ]
+    },
+    "diplomes": {
+     "quality_flag": "ok",
+     "annee": 2023,
+     "source": "insee_dossier_complet",
+     "note": "Population non scolarisée de 15 ans ou plus.",
+     "repartition": [
+      {
+       "label": "Aucun diplôme",
+       "value": 5955.9,
+       "pct": 23.9
+      },
+      {
+       "label": "Brevet des collèges",
+       "value": 1042.6,
+       "pct": 4.2
+      },
+      {
+       "label": "CAP, BEP",
+       "value": 4533.1,
+       "pct": 18.2
+      },
+      {
+       "label": "Baccalauréat",
+       "value": 4059.2,
+       "pct": 16.3
+      },
+      {
+       "label": "Bac+2",
+       "value": 2210.9,
+       "pct": 8.9
+      },
+      {
+       "label": "Licence (bac+3/+4)",
+       "value": 2249.1,
+       "pct": 9.0
+      },
+      {
+       "label": "Bac+5 ou plus",
+       "value": 4867.7,
+       "pct": 19.5
+      }
+     ]
+    },
+    "statut_conjugal": {
+     "quality_flag": "ok",
+     "annee": 2023,
+     "source": "insee_dossier_complet",
+     "note": "Population de 15 ans ou plus.",
+     "repartition": [
+      {
+       "label": "Célibataire",
+       "value": 9663.2,
+       "pct": 33.8
+      },
+      {
+       "label": "Marié",
+       "value": 12216.4,
+       "pct": 42.7
+      },
+      {
+       "label": "En concubinage, union libre",
+       "value": 2659.8,
+       "pct": 9.3
+      },
+      {
+       "label": "Pacsé",
+       "value": 954.7,
+       "pct": 3.3
+      },
+      {
+       "label": "Divorcé",
+       "value": 1757.8,
+       "pct": 6.1
+      },
+      {
+       "label": "Veuf",
+       "value": 1341.2,
+       "pct": 4.7
+      }
+     ]
+    },
+    "scolarisation": {
+     "quality_flag": "ok",
+     "annee": 2023,
+     "source": "insee_dossier_complet",
+     "note": "Taux de scolarisation par tranche d'âge.",
+     "par_tranche": [
+      {
+       "label": "2-5 ans",
+       "value": 1635.0,
+       "pct": 71.5
+      },
+      {
+       "label": "6-10 ans",
+       "value": 2609.6,
+       "pct": 97.9
+      },
+      {
+       "label": "11-14 ans",
+       "value": 1706.6,
+       "pct": 97.8
+      },
+      {
+       "label": "15-17 ans",
+       "value": 1291.5,
+       "pct": 96.1
+      },
+      {
+       "label": "18-24 ans",
+       "value": 1808.3,
+       "pct": 57.5
+      },
+      {
+       "label": "25-29 ans",
+       "value": 282.4,
+       "pct": 9.7
+      }
+     ]
+    },
+    "mobilite_residentielle": {
+     "quality_flag": "ok",
+     "annee": 2023,
+     "source": "insee_dossier_complet",
+     "note": "Lieu de résidence un an auparavant, population de 1 an ou plus.",
+     "repartition": [
+      {
+       "label": "N'a pas déménagé",
+       "value": 32275.4,
+       "pct": 90.1
+      },
+      {
+       "label": "A déménagé dans la commune",
+       "value": 975.8,
+       "pct": 2.7
+      },
+      {
+       "label": "Vient d'une autre commune du département",
+       "value": 485.9,
+       "pct": 1.4
+      },
+      {
+       "label": "Vient d'ailleurs (autre département/pays)",
+       "value": 2070.4,
+       "pct": 5.8
+      }
+     ]
+    },
+    "nombre_enfants": {
+     "quality_flag": "ok",
+     "annee": 2023,
+     "source": "insee_dossier_complet",
+     "note": "Enfants de moins de 25 ans par famille.",
+     "repartition": [
+      {
+       "label": "0 enfant",
+       "value": 3654.6,
+       "pct": 37.9
+      },
+      {
+       "label": "1 enfant",
+       "value": 2529.1,
+       "pct": 26.2
+      },
+      {
+       "label": "2 enfants",
+       "value": 2142.5,
+       "pct": 22.2
+      },
+      {
+       "label": "3 enfants",
+       "value": 969.7,
+       "pct": 10.1
+      },
+      {
+       "label": "4 enfants ou plus",
+       "value": 348.9,
+       "pct": 3.6
+      }
+     ]
+    },
+    "categorie_socioprofessionnelle": {
+     "quality_flag": "ok",
+     "annee": 2023,
+     "source": "insee_dossier_complet",
+     "note": "Population totale de 15 ans ou plus (actifs, retraités, inactifs) — pas seulement les actifs occupés (voir Emploi & Mobilités).",
+     "repartition": [
+      {
+       "label": "Cadres et professions intellectuelles supérieures",
+       "value": 5482.8,
+       "pct": 19.2
+      },
+      {
+       "label": "Professions intermédiaires",
+       "value": 3930.1,
+       "pct": 13.7
+      },
+      {
+       "label": "Employés",
+       "value": 5610.8,
+       "pct": 19.6
+      },
+      {
+       "label": "Ouvriers",
+       "value": 2992.8,
+       "pct": 10.5
+      },
+      {
+       "label": "Artisans, commerçants, chefs d'entreprise",
+       "value": 784.5,
+       "pct": 2.7
+      },
+      {
+       "label": "Agriculteurs",
+       "value": 0.0,
+       "pct": 0.0
+      },
+      {
+       "label": "Retraités",
+       "value": 4582.3,
+       "pct": 16.0
+      },
+      {
+       "label": "Autres inactifs (dont étudiants)",
+       "value": 5353.5,
+       "pct": 18.7
+      }
+     ]
+    }
+   },
+   "economie_equipements": {
+    "entreprises": {
+     "etablissements_actifs": {
+      "value": 2697.0,
+      "year": 2024,
+      "source": "insee_dossier_complet",
+      "quality_flag": "ok"
+     },
+     "emplois_salaries": {
+      "value": 19838.0,
+      "unit": "emplois",
+      "annee": 2024,
+      "source": "insee_dossier_complet",
+      "quality_flag": "ok",
+      "note": "Effectifs salariés présents fin décembre — champ résultats sectoriels REE, plus restreint que les établissements actifs."
+     },
+     "annee": 2024,
+     "secteurs": [
+      {
+       "label": "Commerce, transports, hébergement-restauration",
+       "value": 838.0,
+       "pct": 31.1
+      },
+      {
+       "label": "Administration, enseignement, santé, action sociale",
+       "value": 224.0,
+       "pct": 8.3
+      },
+      {
+       "label": "Activités spécialisées, scientifiques, services aux entreprises",
+       "value": 479.0,
+       "pct": 17.8
+      },
+      {
+       "label": "Autres activités de services",
+       "value": 181.0,
+       "pct": 6.7
+      },
+      {
+       "label": "Construction",
+       "value": 322.0,
+       "pct": 11.9
+      },
+      {
+       "label": "Industrie",
+       "value": 95.0,
+       "pct": 3.5
+      },
+      {
+       "label": "Activités financières et d'assurance",
+       "value": 85.0,
+       "pct": 3.2
+      },
+      {
+       "label": "Activités immobilières",
+       "value": 73.0,
+       "pct": 2.7
+      },
+      {
+       "label": "Information et communication",
+       "value": 400.0,
+       "pct": 14.8
+      }
+     ],
+     "par_taille": [
+      {
+       "label": "0 salarié",
+       "value": 121.0,
+       "pct": 13.1
+      },
+      {
+       "label": "1 à 4 salariés",
+       "value": 451.0,
+       "pct": 48.9
+      },
+      {
+       "label": "5 à 9 salariés",
+       "value": 165.0,
+       "pct": 17.9
+      },
+      {
+       "label": "10 à 19 salariés",
+       "value": 87.0,
+       "pct": 9.4
+      },
+      {
+       "label": "20 à 49 salariés",
+       "value": 50.0,
+       "pct": 5.4
+      },
+      {
+       "label": "50 salariés ou plus",
+       "value": 49.0,
+       "pct": 5.3
+      }
+     ],
+     "par_taille_note": "Champ légèrement plus restreint que le total des établissements actifs (résultats sectoriels REE) : pourcentages calculés sur le total des tranches, pas sur le total ci-dessus."
+    },
+    "creations": {
+     "annee": 2025,
+     "quality_flag": "ok",
+     "entreprises_2025": {
+      "value": 942.0,
+      "year": 2025,
+      "source": "insee_dossier_complet",
+      "quality_flag": "ok"
+     },
+     "etablissements_2025": {
+      "value": 1011.0,
+      "year": 2025,
+      "source": "insee_dossier_complet",
+      "quality_flag": "ok"
+     }
+    },
+    "tourisme": {
+     "hotels": {
+      "etablissements": {
+       "value": 2.0,
+       "year": 2026,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "places": {
+       "value": 194.0,
+       "year": 2026,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      }
+     },
+     "campings": {
+      "etablissements": {
+       "value": 0.0,
+       "year": 2026,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "places": {
+       "value": 0.0,
+       "year": 2026,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      }
+     },
+     "autres_hebergements": {
+      "etablissements": {
+       "value": 0.0,
+       "year": 2026,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "places_lits": {
+       "value": 0.0,
+       "year": 2026,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      }
+     },
+     "annee": 2026
+    },
+    "equipements": {
+     "annee": 2025,
+     "denombrement": {
+      "Supérette": {
+       "value": 1.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "Épicerie": {
+       "value": 15.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "Hypermarché / grand magasin": {
+       "value": null,
+       "quality_flag": "missing",
+       "source": "insee_dossier_complet"
+      },
+      "Supermarché": {
+       "value": 4.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "Boulangerie-pâtisserie": {
+       "value": 24.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "Station-service": {
+       "value": 2.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "Station de recharge de véhicules électriques": {
+       "value": 7.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "Coiffure": {
+       "value": 38.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "Médecin généraliste": {
+       "value": 11.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "Pharmacie": {
+       "value": 10.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "Chirurgien-dentiste": {
+       "value": 12.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "Masseur-kinésithérapeute": {
+       "value": 10.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "Infirmier": {
+       "value": 8.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "Psychologue": {
+       "value": 6.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "École maternelle": {
+       "value": 8.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "École primaire": {
+       "value": 1.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "École élémentaire": {
+       "value": 8.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "Collège": {
+       "value": 2.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "Lycée général et/ou technologique": {
+       "value": 1.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      },
+      "Lycée d'enseignement professionnel": {
+       "value": null,
+       "quality_flag": "missing",
+       "source": "insee_dossier_complet"
+      },
+      "Bibliothèque": {
+       "value": 1.0,
+       "year": 2025,
+       "source": "insee_dossier_complet",
+       "quality_flag": "ok"
+      }
+     }
+    }
+   }
+  }
+ },
  "200073013": {
   "code": "200073013",
   "name": "CC Carnelle Pays-de-France",
@@ -8966,1147 +11228,6 @@
       },
       "Bibliothèque": {
        "value": 9.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      }
-     }
-    }
-   }
-  }
- },
- "249500513": {
-  "code": "249500513",
-  "name": "CC du Vexin-Val de Seine",
-  "kind": "epci",
-  "special": false,
-  "members": [
-   "95008",
-   "95011",
-   "95012",
-   "95024",
-   "95046",
-   "95101",
-   "95119",
-   "95139",
-   "95141",
-   "95150",
-   "95157",
-   "95270",
-   "95301",
-   "95309",
-   "95355",
-   "95379",
-   "95429",
-   "95462",
-   "95523",
-   "95541",
-   "95543",
-   "95554",
-   "95651",
-   "95656",
-   "95676",
-   "95690"
-  ],
-  "themes": {
-   "logement": {
-    "parc": {
-     "total": {
-      "value": 7987.30765,
-      "unit": "logements",
-      "year": 2023,
-      "source": "insee_logement_2023",
-      "denominator": null,
-      "quality_flag": "ok"
-     },
-     "residences_principales": {
-      "value": 6797.0922500000015,
-      "unit": "logements",
-      "year": 2023,
-      "source": "insee_logement_2023",
-      "denominator": null,
-      "quality_flag": "ok"
-     },
-     "logements_vacants_rp": {
-      "value": 604.9555000000001,
-      "unit": "logements",
-      "year": 2023,
-      "source": "insee_logement_2023",
-      "denominator": 7987.30765,
-      "quality_flag": "ok"
-     },
-     "maisons": {
-      "value": 5393.586690000001,
-      "unit": "logements",
-      "year": 2023,
-      "source": "insee_logement_2023",
-      "denominator": 6797.0922500000015,
-      "quality_flag": "ok"
-     },
-     "appartements": {
-      "value": 1363.0675999999999,
-      "unit": "logements",
-      "year": 2023,
-      "source": "insee_logement_2023",
-      "denominator": 6797.0922500000015,
-      "quality_flag": "ok"
-     },
-     "part_avant_1971": {
-      "value": 57.872549465350545,
-      "unit": "%",
-      "year": 2023,
-      "source": "insee_logement_2023",
-      "denominator": null,
-      "quality_flag": "ok"
-     }
-    },
-    "occupation": {
-     "proprietaires": {
-      "value": 4810.1949,
-      "unit": "résidences principales",
-      "year": 2023,
-      "source": "insee_logement_2023",
-      "denominator": 6797.0922500000015,
-      "quality_flag": "ok"
-     },
-     "locataires_prive": {
-      "value": 1066.61642,
-      "unit": "résidences principales",
-      "year": 2023,
-      "source": "insee_logement_2023",
-      "denominator": 6797.0922500000015,
-      "quality_flag": "ok"
-     },
-     "locataires_social": {
-      "value": 823.6165499999998,
-      "unit": "résidences principales",
-      "year": 2023,
-      "source": "insee_logement_2023",
-      "denominator": 6797.0922500000015,
-      "quality_flag": "ok"
-     }
-    },
-    "vacance": {
-     "taux_vacance_rp": {
-      "value": 7.573960169169146,
-      "unit": "%",
-      "year": 2023,
-      "source": "insee_logement_2023",
-      "denominator": 7987.30765,
-      "quality_flag": "ok"
-     },
-     "vacance_privee_longue_2025": {
-      "value": 168.0,
-      "unit": "logements",
-      "year": 2025,
-      "source": "lovac",
-      "denominator": null,
-      "quality_flag": "ok"
-     },
-     "rupture_serie": "Rupture méthodologique en 2023 (bascule GMBI) puis rupture de production en 2025 : ne pas tracer de tendance continue sans annotation."
-    },
-    "social": {
-     "rpls_count": {
-      "value": 915.0,
-      "unit": "logements",
-      "year": 2025,
-      "source": "rpls",
-      "denominator": null,
-      "quality_flag": "ok"
-     },
-     "part_rpls_residences_principales": {
-      "value": 13.46163868821995,
-      "unit": "%",
-      "year": 2025,
-      "source": "rpls+insee_logement_2023",
-      "denominator": 6797.0922500000015,
-      "quality_flag": "ok"
-     },
-     "part_financement_tres_social": {
-      "value": 14.098360655737704,
-      "unit": "%",
-      "year": 2025,
-      "source": "rpls",
-      "denominator": 915.0,
-      "quality_flag": "ok"
-     },
-     "part_financement_social": {
-      "value": 67.43169398907104,
-      "unit": "%",
-      "year": 2025,
-      "source": "rpls",
-      "denominator": 915.0,
-      "quality_flag": "ok"
-     },
-     "part_financement_intermediaire": {
-      "value": 5.6830601092896185,
-      "unit": "%",
-      "year": 2025,
-      "source": "rpls",
-      "denominator": 915.0,
-      "quality_flag": "ok"
-     }
-    },
-    "construction": {
-     "autorises_5ans": {
-      "value": 153.0,
-      "unit": "logements",
-      "year": "2021-2025",
-      "source": "sitadel3",
-      "denominator": null,
-      "quality_flag": "ok"
-     },
-     "commences_5ans": {
-      "value": 161.0,
-      "unit": "logements",
-      "year": "2021-2025",
-      "source": "sitadel3",
-      "denominator": null,
-      "quality_flag": "ok"
-     },
-     "serie_annuelle": [
-      {
-       "annee": "2022",
-       "autorises": 93.0,
-       "commences": 48.0
-      },
-      {
-       "annee": "2023",
-       "autorises": 33.0,
-       "commences": 78.0
-      },
-      {
-       "annee": "2024",
-       "autorises": 12.0,
-       "commences": 35.0
-      },
-      {
-       "annee": "2025",
-       "autorises": 15.0,
-       "commences": 0.0
-      }
-     ]
-    },
-    "renovation": {
-     "dpe_observes": {
-      "value": 3190.0,
-      "unit": "diagnostics",
-      "year": 2026,
-      "source": "dpe_ademe",
-      "denominator": null,
-      "quality_flag": "ok"
-     },
-     "dpe_fg_part": {
-      "value": 16.551724137931036,
-      "unit": "%",
-      "year": 2026,
-      "source": "dpe_ademe",
-      "denominator": 3190.0,
-      "quality_flag": "ok"
-     },
-     "anah_programmes_actifs": []
-    },
-    "perimetre_partiel": false,
-    "members_covered": [
-     "95008",
-     "95011",
-     "95012",
-     "95024",
-     "95046",
-     "95101",
-     "95119",
-     "95139",
-     "95141",
-     "95150",
-     "95157",
-     "95270",
-     "95301",
-     "95309",
-     "95355",
-     "95379",
-     "95429",
-     "95462",
-     "95523",
-     "95541",
-     "95543",
-     "95554",
-     "95651",
-     "95656",
-     "95676",
-     "95690"
-    ],
-    "energie_chauffage": {
-     "quality_flag": "ok",
-     "annee": 2023,
-     "source": "insee_dossier_complet",
-     "repartition": [
-      {
-       "label": "Électricité",
-       "value": 3238.6,
-       "pct": 46.5
-      },
-      {
-       "label": "Gaz de ville / réseau de chaleur",
-       "value": 1572.0,
-       "pct": 22.6
-      },
-      {
-       "label": "Fioul (mazout)",
-       "value": 970.8,
-       "pct": 14.0
-      },
-      {
-       "label": "Gaz en bouteille ou citerne",
-       "value": 190.6,
-       "pct": 2.7
-      },
-      {
-       "label": "Autre (bois, solaire, géothermie…)",
-       "value": 986.0,
-       "pct": 14.2
-      }
-     ]
-    },
-    "anciennete_emmenagement": {
-     "quality_flag": "ok",
-     "annee": 2023,
-     "source": "insee_dossier_complet",
-     "repartition": [
-      {
-       "label": "Moins de 2 ans",
-       "value": 618.0,
-       "pct": 8.9
-      },
-      {
-       "label": "2 à 4 ans",
-       "value": 1262.5,
-       "pct": 18.1
-      },
-      {
-       "label": "5 à 9 ans",
-       "value": 1353.3,
-       "pct": 19.4
-      },
-      {
-       "label": "10 à 19 ans",
-       "value": 1441.6,
-       "pct": 20.7
-      },
-      {
-       "label": "20 à 29 ans",
-       "value": 902.4,
-       "pct": 13.0
-      },
-      {
-       "label": "30 ans ou plus",
-       "value": 1380.2,
-       "pct": 19.8
-      }
-     ]
-    },
-    "nb_pieces_moyen": {
-     "value": 4.5,
-     "unit": "pièces",
-     "annee": 2023,
-     "source": "insee_dossier_complet",
-     "quality_flag": "ok"
-    },
-    "part_avec_stationnement": {
-     "value": 68.6,
-     "unit": "%",
-     "annee": 2023,
-     "source": "insee_dossier_complet",
-     "quality_flag": "ok"
-    }
-   },
-   "emploi_mobilites": {
-    "scope_note": "Champs calculés sur les actifs occupés résidents de 15 ans ou plus (Insee RP2023, fichier détail Mobilités professionnelles, poids IPONDI) — pas sur la population générale de la commune.",
-    "actifs_occupes_residents": 7349.2,
-    "profession": [
-     {
-      "label": "Agriculteur",
-      "value": 59.5,
-      "pct": 0.8
-     },
-     {
-      "label": "Artisan, commerçant et chef d'entreprise",
-      "value": 489.2,
-      "pct": 6.7
-     },
-     {
-      "label": "Cadres",
-      "value": 1450.2,
-      "pct": 19.7
-     },
-     {
-      "label": "Profession intermédiaire",
-      "value": 2190.2,
-      "pct": 29.8
-     },
-     {
-      "label": "Employé",
-      "value": 1903.1,
-      "pct": 25.9
-     },
-     {
-      "label": "Ouvrier",
-      "value": 1256.9,
-      "pct": 17.1
-     }
-    ],
-    "employment": [
-     {
-      "label": "Emploi stable",
-      "value": 5694.4,
-      "pct": 77.5
-     },
-     {
-      "label": "Contrat court / insertion",
-      "value": 761.7,
-      "pct": 10.4
-     },
-     {
-      "label": "Indépendant / employeur",
-      "value": 893.1,
-      "pct": 12.2
-     }
-    ],
-    "worktime": [
-     {
-      "label": "Temps complet",
-      "value": 6455.6,
-      "pct": 87.8
-     },
-     {
-      "label": "Temps partiel",
-      "value": 893.6,
-      "pct": 12.2
-     }
-    ],
-    "transport": [
-     {
-      "label": "Pas de transport",
-      "value": 335.5,
-      "pct": 4.6
-     },
-     {
-      "label": "Marche à pied (ou rollers, patinette)",
-      "value": 315.0,
-      "pct": 4.3
-     },
-     {
-      "label": "Vélo (y compris à assistance électrique)",
-      "value": 24.3,
-      "pct": 0.3
-     },
-     {
-      "label": "Deux-roues motorisé",
-      "value": 54.8,
-      "pct": 0.7
-     },
-     {
-      "label": "Voiture, camion, fourgonnette",
-      "value": 5892.3,
-      "pct": 80.2
-     },
-     {
-      "label": "Transports en commun",
-      "value": 727.3,
-      "pct": 9.9
-     }
-    ],
-    "cars": [
-     {
-      "label": "Sans voiture",
-      "value": 227.7,
-      "pct": 3.1
-     },
-     {
-      "label": "Une voiture",
-      "value": 2222.7,
-      "pct": 30.2
-     },
-     {
-      "label": "Deux voitures ou plus",
-      "value": 4861.7,
-      "pct": 66.2
-     }
-    ],
-    "chomage_rp": {
-     "quality_flag": "ok",
-     "annee": 2023,
-     "source": "insee_dossier_complet",
-     "scope_note": "Chômage au sens du recensement, population 15-64 ans — champ RP, distinct des actifs occupés résidents MOBPRO ci-dessus.",
-     "taux_chomage_15_64": {
-      "value": 10.0,
-      "unit": "%",
-      "quality_flag": "ok",
-      "source": "insee_dossier_complet"
-     }
-    },
-    "salaires": {
-     "quality_flag": "ok",
-     "annee": 2023,
-     "source": "insee_dossier_complet",
-     "note": "Salaire net mensuel moyen en équivalent temps plein (EQTP).",
-     "par_sexe": {
-      "ensemble": {
-       "value": 2327.0,
-       "year": 2024,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "hommes": {
-       "value": 2384.0,
-       "year": 2024,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "femmes": {
-       "value": 2249.0,
-       "year": 2024,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      }
-     },
-     "par_csp": [
-      {
-       "label": "Cadres",
-       "value": 3437.0
-      },
-      {
-       "label": "Professions intermédiaires",
-       "value": 2607.0
-      },
-      {
-       "label": "Employés",
-       "value": 2023.0
-      },
-      {
-       "label": "Ouvriers",
-       "value": 2166.0
-      }
-     ]
-    }
-   },
-   "habitants_partiel": {
-    "diploma_scope_note": "Champs calculés sur les actifs occupés résidents de 15 ans ou plus (Insee RP2023, fichier détail Mobilités professionnelles, poids IPONDI) — pas sur la population générale de la commune.",
-    "diploma_actifs_occupes": [
-     {
-      "label": "Sans diplôme",
-      "value": 642.9,
-      "pct": 8.7
-     },
-     {
-      "label": "Brevet",
-      "value": 256.9,
-      "pct": 3.5
-     },
-     {
-      "label": "CAP-BEP",
-      "value": 1522.6,
-      "pct": 20.7
-     },
-     {
-      "label": "Baccalauréat",
-      "value": 1796.3,
-      "pct": 24.4
-     },
-     {
-      "label": "Bac+2",
-      "value": 1095.4,
-      "pct": 14.9
-     },
-     {
-      "label": "Bac+3 ou plus",
-      "value": 2035.0,
-      "pct": 27.7
-     }
-    ]
-   },
-   "habitants": {
-    "population_totale": {
-     "value": 16528,
-     "year": 2023,
-     "source": "insee_rp_population",
-     "quality_flag": "ok"
-    },
-    "pyramide_ages": {
-     "quality_flag": "ok",
-     "annee": 2023,
-     "source": "insee_dossier_complet",
-     "tranches": [
-      {
-       "label": "Moins de 20 ans",
-       "value": 4041.6,
-       "pct": 24.5
-      },
-      {
-       "label": "20 à 64 ans",
-       "value": 9365.6,
-       "pct": 56.7
-      },
-      {
-       "label": "65 ans ou plus",
-       "value": 3120.8,
-       "pct": 18.9
-      }
-     ]
-    },
-    "revenus_pauvrete": {
-     "niveau_vie_median": {
-      "value": 28720.0,
-      "year": 2023,
-      "source": "insee_dossier_complet",
-      "quality_flag": "ok"
-     },
-     "taux_pauvrete": {
-      "value": 10.0,
-      "year": 2023,
-      "source": "insee_dossier_complet",
-      "quality_flag": "ok"
-     }
-    },
-    "structure_familles": {
-     "quality_flag": "ok",
-     "annee": 2023,
-     "source": "insee_dossier_complet",
-     "nombre_familles": {
-      "value": 4616.63522,
-      "quality_flag": "ok"
-     },
-     "repartition": [
-      {
-       "label": "Couple sans enfant",
-       "value": 1762.2,
-       "pct": 38.2
-      },
-      {
-       "label": "Couple avec enfant(s)",
-       "value": 2051.2,
-       "pct": 44.4
-      },
-      {
-       "label": "Père seul avec enfant(s)",
-       "value": 144.1,
-       "pct": 3.1
-      },
-      {
-       "label": "Mère seule avec enfant(s)",
-       "value": 659.2,
-       "pct": 14.3
-      }
-     ]
-    },
-    "diplomes": {
-     "quality_flag": "ok",
-     "annee": 2023,
-     "source": "insee_dossier_complet",
-     "note": "Population non scolarisée de 15 ans ou plus.",
-     "repartition": [
-      {
-       "label": "Aucun diplôme",
-       "value": 2170.5,
-       "pct": 17.7
-      },
-      {
-       "label": "Brevet des collèges",
-       "value": 639.5,
-       "pct": 5.2
-      },
-      {
-       "label": "CAP, BEP",
-       "value": 2951.6,
-       "pct": 24.0
-      },
-      {
-       "label": "Baccalauréat",
-       "value": 2504.8,
-       "pct": 20.4
-      },
-      {
-       "label": "Bac+2",
-       "value": 1487.8,
-       "pct": 12.1
-      },
-      {
-       "label": "Licence (bac+3/+4)",
-       "value": 1260.4,
-       "pct": 10.3
-      },
-      {
-       "label": "Bac+5 ou plus",
-       "value": 1261.0,
-       "pct": 10.3
-      }
-     ]
-    },
-    "statut_conjugal": {
-     "quality_flag": "ok",
-     "annee": 2023,
-     "source": "insee_dossier_complet",
-     "note": "Population de 15 ans ou plus.",
-     "repartition": [
-      {
-       "label": "Célibataire",
-       "value": 3766.2,
-       "pct": 27.8
-      },
-      {
-       "label": "Marié",
-       "value": 5583.5,
-       "pct": 41.2
-      },
-      {
-       "label": "En concubinage, union libre",
-       "value": 1601.1,
-       "pct": 11.8
-      },
-      {
-       "label": "Pacsé",
-       "value": 957.7,
-       "pct": 7.1
-      },
-      {
-       "label": "Divorcé",
-       "value": 869.8,
-       "pct": 6.4
-      },
-      {
-       "label": "Veuf",
-       "value": 775.2,
-       "pct": 5.7
-      }
-     ]
-    },
-    "scolarisation": {
-     "quality_flag": "ok",
-     "annee": 2023,
-     "source": "insee_dossier_complet",
-     "note": "Taux de scolarisation par tranche d'âge.",
-     "par_tranche": [
-      {
-       "label": "2-5 ans",
-       "value": 526.7,
-       "pct": 75.4
-      },
-      {
-       "label": "6-10 ans",
-       "value": 1027.5,
-       "pct": 97.1
-      },
-      {
-       "label": "11-14 ans",
-       "value": 890.3,
-       "pct": 97.6
-      },
-      {
-       "label": "15-17 ans",
-       "value": 674.8,
-       "pct": 94.1
-      },
-      {
-       "label": "18-24 ans",
-       "value": 473.9,
-       "pct": 44.2
-      },
-      {
-       "label": "25-29 ans",
-       "value": 28.7,
-       "pct": 3.7
-      }
-     ]
-    },
-    "mobilite_residentielle": {
-     "quality_flag": "ok",
-     "annee": 2023,
-     "source": "insee_dossier_complet",
-     "note": "Lieu de résidence un an auparavant, population de 1 an ou plus.",
-     "repartition": [
-      {
-       "label": "N'a pas déménagé",
-       "value": 15079.7,
-       "pct": 92.2
-      },
-      {
-       "label": "A déménagé dans la commune",
-       "value": 255.5,
-       "pct": 1.6
-      },
-      {
-       "label": "Vient d'une autre commune du département",
-       "value": 546.3,
-       "pct": 3.3
-      },
-      {
-       "label": "Vient d'ailleurs (autre département/pays)",
-       "value": 477.6,
-       "pct": 2.9
-      }
-     ]
-    },
-    "nombre_enfants": {
-     "quality_flag": "ok",
-     "annee": 2023,
-     "source": "insee_dossier_complet",
-     "note": "Enfants de moins de 25 ans par famille.",
-     "repartition": [
-      {
-       "label": "0 enfant",
-       "value": 2076.8,
-       "pct": 45.0
-      },
-      {
-       "label": "1 enfant",
-       "value": 1059.3,
-       "pct": 22.9
-      },
-      {
-       "label": "2 enfants",
-       "value": 1037.8,
-       "pct": 22.5
-      },
-      {
-       "label": "3 enfants",
-       "value": 322.4,
-       "pct": 7.0
-      },
-      {
-       "label": "4 enfants ou plus",
-       "value": 120.3,
-       "pct": 2.6
-      }
-     ]
-    },
-    "categorie_socioprofessionnelle": {
-     "quality_flag": "ok",
-     "annee": 2023,
-     "source": "insee_dossier_complet",
-     "note": "Population totale de 15 ans ou plus (actifs, retraités, inactifs) — pas seulement les actifs occupés (voir Emploi & Mobilités).",
-     "repartition": [
-      {
-       "label": "Cadres et professions intellectuelles supérieures",
-       "value": 1560.6,
-       "pct": 11.5
-      },
-      {
-       "label": "Professions intermédiaires",
-       "value": 2389.1,
-       "pct": 17.6
-      },
-      {
-       "label": "Employés",
-       "value": 2131.2,
-       "pct": 15.7
-      },
-      {
-       "label": "Ouvriers",
-       "value": 1484.4,
-       "pct": 11.0
-      },
-      {
-       "label": "Artisans, commerçants, chefs d'entreprise",
-       "value": 529.3,
-       "pct": 3.9
-      },
-      {
-       "label": "Agriculteurs",
-       "value": 59.5,
-       "pct": 0.4
-      },
-      {
-       "label": "Retraités",
-       "value": 3464.3,
-       "pct": 25.6
-      },
-      {
-       "label": "Autres inactifs (dont étudiants)",
-       "value": 1921.0,
-       "pct": 14.2
-      }
-     ]
-    }
-   },
-   "economie_equipements": {
-    "entreprises": {
-     "etablissements_actifs": {
-      "value": 1419.0,
-      "year": 2024,
-      "source": "insee_dossier_complet",
-      "quality_flag": "ok"
-     },
-     "emplois_salaries": {
-      "value": 3728.0,
-      "unit": "emplois",
-      "annee": 2024,
-      "source": "insee_dossier_complet",
-      "quality_flag": "ok",
-      "note": "Effectifs salariés présents fin décembre — champ résultats sectoriels REE, plus restreint que les établissements actifs."
-     },
-     "annee": 2024,
-     "secteurs": [
-      {
-       "label": "Commerce, transports, hébergement-restauration",
-       "value": 310.0,
-       "pct": 21.8
-      },
-      {
-       "label": "Administration, enseignement, santé, action sociale",
-       "value": 196.0,
-       "pct": 13.8
-      },
-      {
-       "label": "Activités spécialisées, scientifiques, services aux entreprises",
-       "value": 276.0,
-       "pct": 19.5
-      },
-      {
-       "label": "Autres activités de services",
-       "value": 180.0,
-       "pct": 12.7
-      },
-      {
-       "label": "Construction",
-       "value": 174.0,
-       "pct": 12.3
-      },
-      {
-       "label": "Industrie",
-       "value": 106.0,
-       "pct": 7.5
-      },
-      {
-       "label": "Activités financières et d'assurance",
-       "value": 64.0,
-       "pct": 4.5
-      },
-      {
-       "label": "Activités immobilières",
-       "value": 78.0,
-       "pct": 5.5
-      },
-      {
-       "label": "Information et communication",
-       "value": 35.0,
-       "pct": 2.5
-      }
-     ],
-     "par_taille": [
-      {
-       "label": "0 salarié",
-       "value": 58.0,
-       "pct": 10.8
-      },
-      {
-       "label": "1 à 4 salariés",
-       "value": 318.0,
-       "pct": 59.3
-      },
-      {
-       "label": "5 à 9 salariés",
-       "value": 90.0,
-       "pct": 16.8
-      },
-      {
-       "label": "10 à 19 salariés",
-       "value": 34.0,
-       "pct": 6.3
-      },
-      {
-       "label": "20 à 49 salariés",
-       "value": 23.0,
-       "pct": 4.3
-      },
-      {
-       "label": "50 salariés ou plus",
-       "value": 13.0,
-       "pct": 2.4
-      }
-     ],
-     "par_taille_note": "Champ légèrement plus restreint que le total des établissements actifs (résultats sectoriels REE) : pourcentages calculés sur le total des tranches, pas sur le total ci-dessus."
-    },
-    "creations": {
-     "annee": 2025,
-     "quality_flag": "ok",
-     "entreprises_2025": {
-      "value": 252.0,
-      "year": 2025,
-      "source": "insee_dossier_complet",
-      "quality_flag": "ok"
-     },
-     "etablissements_2025": {
-      "value": 279.0,
-      "year": 2025,
-      "source": "insee_dossier_complet",
-      "quality_flag": "ok"
-     }
-    },
-    "tourisme": {
-     "hotels": {
-      "etablissements": {
-       "value": 4.0,
-       "year": 2026,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "places": {
-       "value": 227.0,
-       "year": 2026,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      }
-     },
-     "campings": {
-      "etablissements": {
-       "value": 0.0,
-       "year": 2026,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "places": {
-       "value": 0.0,
-       "year": 2026,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      }
-     },
-     "autres_hebergements": {
-      "etablissements": {
-       "value": 0.0,
-       "year": 2026,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "places_lits": {
-       "value": 0.0,
-       "year": 2026,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      }
-     },
-     "annee": 2026
-    },
-    "equipements": {
-     "annee": 2025,
-     "denombrement": {
-      "Supérette": {
-       "value": null,
-       "quality_flag": "missing",
-       "source": "insee_dossier_complet"
-      },
-      "Épicerie": {
-       "value": 9.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "Hypermarché / grand magasin": {
-       "value": null,
-       "quality_flag": "missing",
-       "source": "insee_dossier_complet"
-      },
-      "Supermarché": {
-       "value": 4.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "Boulangerie-pâtisserie": {
-       "value": 5.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "Station-service": {
-       "value": 3.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "Station de recharge de véhicules électriques": {
-       "value": 8.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "Coiffure": {
-       "value": 12.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "Médecin généraliste": {
-       "value": 10.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "Pharmacie": {
-       "value": 4.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "Chirurgien-dentiste": {
-       "value": 4.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "Masseur-kinésithérapeute": {
-       "value": 12.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "Infirmier": {
-       "value": 20.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "Psychologue": {
-       "value": 5.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "École maternelle": {
-       "value": 4.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "École primaire": {
-       "value": 10.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "École élémentaire": {
-       "value": 11.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "Collège": {
-       "value": 4.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "Lycée général et/ou technologique": {
-       "value": null,
-       "quality_flag": "missing",
-       "source": "insee_dossier_complet"
-      },
-      "Lycée d'enseignement professionnel": {
-       "value": null,
-       "quality_flag": "missing",
-       "source": "insee_dossier_complet"
-      },
-      "Bibliothèque": {
-       "value": 4.0,
        "year": 2025,
        "source": "insee_dossier_complet",
        "quality_flag": "ok"
@@ -11313,1127 +12434,6 @@
       },
       "Bibliothèque": {
        "value": 31.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      }
-     }
-    }
-   }
-  }
- },
- "249500489": {
-  "code": "249500489",
-  "name": "CC du Haut Val d’Oise",
-  "kind": "epci",
-  "special": false,
-  "members": [
-   "95052",
-   "95058",
-   "95116",
-   "95134",
-   "95436",
-   "95452",
-   "95456",
-   "95487",
-   "95529"
-  ],
-  "themes": {
-   "logement": {
-    "parc": {
-     "total": {
-      "value": 16614.17079,
-      "unit": "logements",
-      "year": 2023,
-      "source": "insee_logement_2023",
-      "denominator": null,
-      "quality_flag": "ok"
-     },
-     "residences_principales": {
-      "value": 15524.168450000001,
-      "unit": "logements",
-      "year": 2023,
-      "source": "insee_logement_2023",
-      "denominator": null,
-      "quality_flag": "ok"
-     },
-     "logements_vacants_rp": {
-      "value": 935.76037,
-      "unit": "logements",
-      "year": 2023,
-      "source": "insee_logement_2023",
-      "denominator": 16614.17079,
-      "quality_flag": "ok"
-     },
-     "maisons": {
-      "value": 8339.669679999999,
-      "unit": "logements",
-      "year": 2023,
-      "source": "insee_logement_2023",
-      "denominator": 15524.168450000001,
-      "quality_flag": "ok"
-     },
-     "appartements": {
-      "value": 6999.266629999999,
-      "unit": "logements",
-      "year": 2023,
-      "source": "insee_logement_2023",
-      "denominator": 15524.168450000001,
-      "quality_flag": "ok"
-     },
-     "part_avant_1971": {
-      "value": 34.41561846577358,
-      "unit": "%",
-      "year": 2023,
-      "source": "insee_logement_2023",
-      "denominator": null,
-      "quality_flag": "ok"
-     }
-    },
-    "occupation": {
-     "proprietaires": {
-      "value": 8785.937160000001,
-      "unit": "résidences principales",
-      "year": 2023,
-      "source": "insee_logement_2023",
-      "denominator": 15524.168450000001,
-      "quality_flag": "ok"
-     },
-     "locataires_prive": {
-      "value": 2637.27438,
-      "unit": "résidences principales",
-      "year": 2023,
-      "source": "insee_logement_2023",
-      "denominator": 15524.168450000001,
-      "quality_flag": "ok"
-     },
-     "locataires_social": {
-      "value": 3705.8266700000004,
-      "unit": "résidences principales",
-      "year": 2023,
-      "source": "insee_logement_2023",
-      "denominator": 15524.168450000001,
-      "quality_flag": "ok"
-     }
-    },
-    "vacance": {
-     "taux_vacance_rp": {
-      "value": 5.632302579694379,
-      "unit": "%",
-      "year": 2023,
-      "source": "insee_logement_2023",
-      "denominator": 16614.17079,
-      "quality_flag": "ok"
-     },
-     "vacance_privee_longue_2025": {
-      "value": 348.0,
-      "unit": "logements",
-      "year": 2025,
-      "source": "lovac",
-      "denominator": null,
-      "quality_flag": "ok"
-     },
-     "rupture_serie": "Rupture méthodologique en 2023 (bascule GMBI) puis rupture de production en 2025 : ne pas tracer de tendance continue sans annotation."
-    },
-    "social": {
-     "rpls_count": {
-      "value": 4077.0,
-      "unit": "logements",
-      "year": 2025,
-      "source": "rpls",
-      "denominator": null,
-      "quality_flag": "ok"
-     },
-     "part_rpls_residences_principales": {
-      "value": 26.26227622517198,
-      "unit": "%",
-      "year": 2025,
-      "source": "rpls+insee_logement_2023",
-      "denominator": 15524.168450000001,
-      "quality_flag": "ok"
-     },
-     "part_financement_tres_social": {
-      "value": 4.831984302182978,
-      "unit": "%",
-      "year": 2025,
-      "source": "rpls",
-      "denominator": 4077.0,
-      "quality_flag": "ok"
-     },
-     "part_financement_social": {
-      "value": 61.172430708854556,
-      "unit": "%",
-      "year": 2025,
-      "source": "rpls",
-      "denominator": 4077.0,
-      "quality_flag": "ok"
-     },
-     "part_financement_intermediaire": {
-      "value": 12.901643365219522,
-      "unit": "%",
-      "year": 2025,
-      "source": "rpls",
-      "denominator": 4077.0,
-      "quality_flag": "ok"
-     }
-    },
-    "construction": {
-     "autorises_5ans": {
-      "value": 1049.0,
-      "unit": "logements",
-      "year": "2021-2025",
-      "source": "sitadel3",
-      "denominator": null,
-      "quality_flag": "ok"
-     },
-     "commences_5ans": {
-      "value": 573.0,
-      "unit": "logements",
-      "year": "2021-2025",
-      "source": "sitadel3",
-      "denominator": null,
-      "quality_flag": "ok"
-     },
-     "serie_annuelle": [
-      {
-       "annee": "2022",
-       "autorises": 283.0,
-       "commences": 229.0
-      },
-      {
-       "annee": "2023",
-       "autorises": 367.0,
-       "commences": 137.0
-      },
-      {
-       "annee": "2024",
-       "autorises": 223.0,
-       "commences": 207.0
-      },
-      {
-       "annee": "2025",
-       "autorises": 176.0,
-       "commences": 0.0
-      }
-     ]
-    },
-    "renovation": {
-     "dpe_observes": {
-      "value": 8404.0,
-      "unit": "diagnostics",
-      "year": 2026,
-      "source": "dpe_ademe",
-      "denominator": null,
-      "quality_flag": "ok"
-     },
-     "dpe_fg_part": {
-      "value": 6.996668253212755,
-      "unit": "%",
-      "year": 2026,
-      "source": "dpe_ademe",
-      "denominator": 8404.0,
-      "quality_flag": "ok"
-     },
-     "anah_programmes_actifs": [
-      {
-       "libelle": "OPAH CCHVO",
-       "type": "OPAH",
-       "fin": "2027-09-30"
-      },
-      {
-       "libelle": "OPAH RU PERSAN BEAUMONT SUR OISE",
-       "type": "OPAH-RU",
-       "fin": "2029-09-30"
-      }
-     ]
-    },
-    "perimetre_partiel": false,
-    "members_covered": [
-     "95052",
-     "95058",
-     "95116",
-     "95134",
-     "95436",
-     "95452",
-     "95456",
-     "95487",
-     "95529"
-    ],
-    "energie_chauffage": {
-     "quality_flag": "ok",
-     "annee": 2023,
-     "source": "insee_dossier_complet",
-     "repartition": [
-      {
-       "label": "Électricité",
-       "value": 6930.8,
-       "pct": 43.9
-      },
-      {
-       "label": "Gaz de ville / réseau de chaleur",
-       "value": 7264.9,
-       "pct": 46.1
-      },
-      {
-       "label": "Fioul (mazout)",
-       "value": 474.1,
-       "pct": 3.0
-      },
-      {
-       "label": "Gaz en bouteille ou citerne",
-       "value": 91.8,
-       "pct": 0.6
-      },
-      {
-       "label": "Autre (bois, solaire, géothermie…)",
-       "value": 1014.4,
-       "pct": 6.4
-      }
-     ]
-    },
-    "anciennete_emmenagement": {
-     "quality_flag": "ok",
-     "annee": 2023,
-     "source": "insee_dossier_complet",
-     "repartition": [
-      {
-       "label": "Moins de 2 ans",
-       "value": 1607.0,
-       "pct": 10.2
-      },
-      {
-       "label": "2 à 4 ans",
-       "value": 3352.0,
-       "pct": 21.2
-      },
-      {
-       "label": "5 à 9 ans",
-       "value": 3410.6,
-       "pct": 21.6
-      },
-      {
-       "label": "10 à 19 ans",
-       "value": 3308.3,
-       "pct": 21.0
-      },
-      {
-       "label": "20 à 29 ans",
-       "value": 1858.7,
-       "pct": 11.8
-      },
-      {
-       "label": "30 ans ou plus",
-       "value": 2239.5,
-       "pct": 14.2
-      }
-     ]
-    },
-    "nb_pieces_moyen": {
-     "value": 3.9,
-     "unit": "pièces",
-     "annee": 2023,
-     "source": "insee_dossier_complet",
-     "quality_flag": "ok"
-    },
-    "part_avec_stationnement": {
-     "value": 69.7,
-     "unit": "%",
-     "annee": 2023,
-     "source": "insee_dossier_complet",
-     "quality_flag": "ok"
-    }
-   },
-   "emploi_mobilites": {
-    "scope_note": "Champs calculés sur les actifs occupés résidents de 15 ans ou plus (Insee RP2023, fichier détail Mobilités professionnelles, poids IPONDI) — pas sur la population générale de la commune.",
-    "actifs_occupes_residents": 18014.5,
-    "profession": [
-     {
-      "label": "Agriculteur",
-      "value": 15.3,
-      "pct": 0.1
-     },
-     {
-      "label": "Artisan, commerçant et chef d'entreprise",
-      "value": 849.3,
-      "pct": 4.7
-     },
-     {
-      "label": "Cadres",
-      "value": 2642.7,
-      "pct": 14.7
-     },
-     {
-      "label": "Profession intermédiaire",
-      "value": 5540.4,
-      "pct": 30.8
-     },
-     {
-      "label": "Employé",
-      "value": 5582.3,
-      "pct": 31.0
-     },
-     {
-      "label": "Ouvrier",
-      "value": 3384.5,
-      "pct": 18.8
-     }
-    ],
-    "employment": [
-     {
-      "label": "Emploi stable",
-      "value": 14814.6,
-      "pct": 82.2
-     },
-     {
-      "label": "Contrat court / insertion",
-      "value": 1950.7,
-      "pct": 10.8
-     },
-     {
-      "label": "Indépendant / employeur",
-      "value": 1249.2,
-      "pct": 6.9
-     }
-    ],
-    "worktime": [
-     {
-      "label": "Temps complet",
-      "value": 16065.7,
-      "pct": 89.2
-     },
-     {
-      "label": "Temps partiel",
-      "value": 1948.8,
-      "pct": 10.8
-     }
-    ],
-    "transport": [
-     {
-      "label": "Pas de transport",
-      "value": 392.6,
-      "pct": 2.2
-     },
-     {
-      "label": "Marche à pied (ou rollers, patinette)",
-      "value": 897.6,
-      "pct": 5.0
-     },
-     {
-      "label": "Vélo (y compris à assistance électrique)",
-      "value": 224.2,
-      "pct": 1.2
-     },
-     {
-      "label": "Deux-roues motorisé",
-      "value": 111.6,
-      "pct": 0.6
-     },
-     {
-      "label": "Voiture, camion, fourgonnette",
-      "value": 11793.3,
-      "pct": 65.5
-     },
-     {
-      "label": "Transports en commun",
-      "value": 4595.2,
-      "pct": 25.5
-     }
-    ],
-    "cars": [
-     {
-      "label": "Sans voiture",
-      "value": 1321.4,
-      "pct": 7.3
-     },
-     {
-      "label": "Une voiture",
-      "value": 6993.8,
-      "pct": 38.8
-     },
-     {
-      "label": "Deux voitures ou plus",
-      "value": 9458.9,
-      "pct": 52.5
-     }
-    ],
-    "chomage_rp": {
-     "quality_flag": "ok",
-     "annee": 2023,
-     "source": "insee_dossier_complet",
-     "scope_note": "Chômage au sens du recensement, population 15-64 ans — champ RP, distinct des actifs occupés résidents MOBPRO ci-dessus.",
-     "taux_chomage_15_64": {
-      "value": 12.0,
-      "unit": "%",
-      "quality_flag": "ok",
-      "source": "insee_dossier_complet"
-     }
-    },
-    "salaires": {
-     "quality_flag": "ok",
-     "annee": 2023,
-     "source": "insee_dossier_complet",
-     "note": "Salaire net mensuel moyen en équivalent temps plein (EQTP).",
-     "par_sexe": {
-      "ensemble": {
-       "value": 2375.0,
-       "year": 2024,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "hommes": {
-       "value": 2452.0,
-       "year": 2024,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "femmes": {
-       "value": 2216.0,
-       "year": 2024,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      }
-     },
-     "par_csp": [
-      {
-       "label": "Cadres",
-       "value": 4241.0
-      },
-      {
-       "label": "Professions intermédiaires",
-       "value": 2612.0
-      },
-      {
-       "label": "Employés",
-       "value": 1905.0
-      },
-      {
-       "label": "Ouvriers",
-       "value": 2014.0
-      }
-     ]
-    }
-   },
-   "habitants_partiel": {
-    "diploma_scope_note": "Champs calculés sur les actifs occupés résidents de 15 ans ou plus (Insee RP2023, fichier détail Mobilités professionnelles, poids IPONDI) — pas sur la population générale de la commune.",
-    "diploma_actifs_occupes": [
-     {
-      "label": "Sans diplôme",
-      "value": 2499.3,
-      "pct": 13.9
-     },
-     {
-      "label": "Brevet",
-      "value": 710.7,
-      "pct": 3.9
-     },
-     {
-      "label": "CAP-BEP",
-      "value": 3980.4,
-      "pct": 22.1
-     },
-     {
-      "label": "Baccalauréat",
-      "value": 4290.9,
-      "pct": 23.8
-     },
-     {
-      "label": "Bac+2",
-      "value": 2441.9,
-      "pct": 13.6
-     },
-     {
-      "label": "Bac+3 ou plus",
-      "value": 4091.2,
-      "pct": 22.7
-     }
-    ]
-   },
-   "habitants": {
-    "population_totale": {
-     "value": 41284,
-     "year": 2023,
-     "source": "insee_rp_population",
-     "quality_flag": "ok"
-    },
-    "pyramide_ages": {
-     "quality_flag": "ok",
-     "annee": 2023,
-     "source": "insee_dossier_complet",
-     "tranches": [
-      {
-       "label": "Moins de 20 ans",
-       "value": 12332.6,
-       "pct": 29.9
-      },
-      {
-       "label": "20 à 64 ans",
-       "value": 23723.9,
-       "pct": 57.5
-      },
-      {
-       "label": "65 ans ou plus",
-       "value": 5227.5,
-       "pct": 12.7
-      }
-     ]
-    },
-    "revenus_pauvrete": {
-     "niveau_vie_median": {
-      "value": 25410.0,
-      "year": 2023,
-      "source": "insee_dossier_complet",
-      "quality_flag": "ok"
-     },
-     "taux_pauvrete": {
-      "value": 16.7,
-      "year": 2023,
-      "source": "insee_dossier_complet",
-      "quality_flag": "ok"
-     }
-    },
-    "structure_familles": {
-     "quality_flag": "ok",
-     "annee": 2023,
-     "source": "insee_dossier_complet",
-     "nombre_familles": {
-      "value": 10938.35648,
-      "quality_flag": "ok"
-     },
-     "repartition": [
-      {
-       "label": "Couple sans enfant",
-       "value": 3260.3,
-       "pct": 29.8
-      },
-      {
-       "label": "Couple avec enfant(s)",
-       "value": 5419.2,
-       "pct": 49.5
-      },
-      {
-       "label": "Père seul avec enfant(s)",
-       "value": 389.8,
-       "pct": 3.6
-      },
-      {
-       "label": "Mère seule avec enfant(s)",
-       "value": 1869.0,
-       "pct": 17.1
-      }
-     ]
-    },
-    "diplomes": {
-     "quality_flag": "ok",
-     "annee": 2023,
-     "source": "insee_dossier_complet",
-     "note": "Population non scolarisée de 15 ans ou plus.",
-     "repartition": [
-      {
-       "label": "Aucun diplôme",
-       "value": 6127.1,
-       "pct": 22.0
-      },
-      {
-       "label": "Brevet des collèges",
-       "value": 1517.3,
-       "pct": 5.4
-      },
-      {
-       "label": "CAP, BEP",
-       "value": 6908.5,
-       "pct": 24.8
-      },
-      {
-       "label": "Baccalauréat",
-       "value": 5599.7,
-       "pct": 20.1
-      },
-      {
-       "label": "Bac+2",
-       "value": 3086.2,
-       "pct": 11.1
-      },
-      {
-       "label": "Licence (bac+3/+4)",
-       "value": 2625.0,
-       "pct": 9.4
-      },
-      {
-       "label": "Bac+5 ou plus",
-       "value": 2041.7,
-       "pct": 7.3
-      }
-     ]
-    },
-    "statut_conjugal": {
-     "quality_flag": "ok",
-     "annee": 2023,
-     "source": "insee_dossier_complet",
-     "note": "Population de 15 ans ou plus.",
-     "repartition": [
-      {
-       "label": "Célibataire",
-       "value": 10492.5,
-       "pct": 32.9
-      },
-      {
-       "label": "Marié",
-       "value": 13004.2,
-       "pct": 40.7
-      },
-      {
-       "label": "En concubinage, union libre",
-       "value": 3568.0,
-       "pct": 11.2
-      },
-      {
-       "label": "Pacsé",
-       "value": 1641.7,
-       "pct": 5.1
-      },
-      {
-       "label": "Divorcé",
-       "value": 1775.5,
-       "pct": 5.6
-      },
-      {
-       "label": "Veuf",
-       "value": 1437.2,
-       "pct": 4.5
-      }
-     ]
-    },
-    "scolarisation": {
-     "quality_flag": "ok",
-     "annee": 2023,
-     "source": "insee_dossier_complet",
-     "note": "Taux de scolarisation par tranche d'âge.",
-     "par_tranche": [
-      {
-       "label": "2-5 ans",
-       "value": 1777.9,
-       "pct": 72.2
-      },
-      {
-       "label": "6-10 ans",
-       "value": 3108.1,
-       "pct": 98.1
-      },
-      {
-       "label": "11-14 ans",
-       "value": 2618.2,
-       "pct": 98.3
-      },
-      {
-       "label": "15-17 ans",
-       "value": 1875.0,
-       "pct": 95.6
-      },
-      {
-       "label": "18-24 ans",
-       "value": 1593.5,
-       "pct": 45.8
-      },
-      {
-       "label": "25-29 ans",
-       "value": 189.2,
-       "pct": 7.6
-      }
-     ]
-    },
-    "mobilite_residentielle": {
-     "quality_flag": "ok",
-     "annee": 2023,
-     "source": "insee_dossier_complet",
-     "note": "Lieu de résidence un an auparavant, population de 1 an ou plus.",
-     "repartition": [
-      {
-       "label": "N'a pas déménagé",
-       "value": 37250.9,
-       "pct": 91.5
-      },
-      {
-       "label": "A déménagé dans la commune",
-       "value": 807.5,
-       "pct": 2.0
-      },
-      {
-       "label": "Vient d'une autre commune du département",
-       "value": 1486.2,
-       "pct": 3.6
-      },
-      {
-       "label": "Vient d'ailleurs (autre département/pays)",
-       "value": 1179.0,
-       "pct": 2.9
-      }
-     ]
-    },
-    "nombre_enfants": {
-     "quality_flag": "ok",
-     "annee": 2023,
-     "source": "insee_dossier_complet",
-     "note": "Enfants de moins de 25 ans par famille.",
-     "repartition": [
-      {
-       "label": "0 enfant",
-       "value": 4161.9,
-       "pct": 38.0
-      },
-      {
-       "label": "1 enfant",
-       "value": 2523.2,
-       "pct": 23.1
-      },
-      {
-       "label": "2 enfants",
-       "value": 2472.1,
-       "pct": 22.6
-      },
-      {
-       "label": "3 enfants",
-       "value": 1260.8,
-       "pct": 11.5
-      },
-      {
-       "label": "4 enfants ou plus",
-       "value": 520.3,
-       "pct": 4.8
-      }
-     ]
-    },
-    "categorie_socioprofessionnelle": {
-     "quality_flag": "ok",
-     "annee": 2023,
-     "source": "insee_dossier_complet",
-     "note": "Population totale de 15 ans ou plus (actifs, retraités, inactifs) — pas seulement les actifs occupés (voir Emploi & Mobilités).",
-     "repartition": [
-      {
-       "label": "Cadres et professions intellectuelles supérieures",
-       "value": 2755.3,
-       "pct": 8.6
-      },
-      {
-       "label": "Professions intermédiaires",
-       "value": 5829.7,
-       "pct": 18.3
-      },
-      {
-       "label": "Employés",
-       "value": 6383.6,
-       "pct": 20.0
-      },
-      {
-       "label": "Ouvriers",
-       "value": 4082.5,
-       "pct": 12.8
-      },
-      {
-       "label": "Artisans, commerçants, chefs d'entreprise",
-       "value": 883.8,
-       "pct": 2.8
-      },
-      {
-       "label": "Agriculteurs",
-       "value": 19.5,
-       "pct": 0.1
-      },
-      {
-       "label": "Retraités",
-       "value": 6056.8,
-       "pct": 19.0
-      },
-      {
-       "label": "Autres inactifs (dont étudiants)",
-       "value": 6008.8,
-       "pct": 18.8
-      }
-     ]
-    }
-   },
-   "economie_equipements": {
-    "entreprises": {
-     "etablissements_actifs": {
-      "value": 2577.0,
-      "year": 2024,
-      "source": "insee_dossier_complet",
-      "quality_flag": "ok"
-     },
-     "emplois_salaries": {
-      "value": 10299.0,
-      "unit": "emplois",
-      "annee": 2024,
-      "source": "insee_dossier_complet",
-      "quality_flag": "ok",
-      "note": "Effectifs salariés présents fin décembre — champ résultats sectoriels REE, plus restreint que les établissements actifs."
-     },
-     "annee": 2024,
-     "secteurs": [
-      {
-       "label": "Commerce, transports, hébergement-restauration",
-       "value": 799.0,
-       "pct": 31.0
-      },
-      {
-       "label": "Administration, enseignement, santé, action sociale",
-       "value": 336.0,
-       "pct": 13.0
-      },
-      {
-       "label": "Activités spécialisées, scientifiques, services aux entreprises",
-       "value": 438.0,
-       "pct": 17.0
-      },
-      {
-       "label": "Autres activités de services",
-       "value": 233.0,
-       "pct": 9.0
-      },
-      {
-       "label": "Construction",
-       "value": 349.0,
-       "pct": 13.5
-      },
-      {
-       "label": "Industrie",
-       "value": 143.0,
-       "pct": 5.5
-      },
-      {
-       "label": "Activités financières et d'assurance",
-       "value": 71.0,
-       "pct": 2.8
-      },
-      {
-       "label": "Activités immobilières",
-       "value": 114.0,
-       "pct": 4.4
-      },
-      {
-       "label": "Information et communication",
-       "value": 94.0,
-       "pct": 3.6
-      }
-     ],
-     "par_taille": [
-      {
-       "label": "0 salarié",
-       "value": 74.0,
-       "pct": 8.2
-      },
-      {
-       "label": "1 à 4 salariés",
-       "value": 470.0,
-       "pct": 52.2
-      },
-      {
-       "label": "5 à 9 salariés",
-       "value": 171.0,
-       "pct": 19.0
-      },
-      {
-       "label": "10 à 19 salariés",
-       "value": 92.0,
-       "pct": 10.2
-      },
-      {
-       "label": "20 à 49 salariés",
-       "value": 55.0,
-       "pct": 6.1
-      },
-      {
-       "label": "50 salariés ou plus",
-       "value": 39.0,
-       "pct": 4.3
-      }
-     ],
-     "par_taille_note": "Champ légèrement plus restreint que le total des établissements actifs (résultats sectoriels REE) : pourcentages calculés sur le total des tranches, pas sur le total ci-dessus."
-    },
-    "creations": {
-     "annee": 2025,
-     "quality_flag": "ok",
-     "entreprises_2025": {
-      "value": 721.0,
-      "year": 2025,
-      "source": "insee_dossier_complet",
-      "quality_flag": "ok"
-     },
-     "etablissements_2025": {
-      "value": 774.0,
-      "year": 2025,
-      "source": "insee_dossier_complet",
-      "quality_flag": "ok"
-     }
-    },
-    "tourisme": {
-     "hotels": {
-      "etablissements": {
-       "value": 1.0,
-       "year": 2026,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "places": {
-       "value": 16.0,
-       "year": 2026,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      }
-     },
-     "campings": {
-      "etablissements": {
-       "value": 0.0,
-       "year": 2026,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "places": {
-       "value": 0.0,
-       "year": 2026,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      }
-     },
-     "autres_hebergements": {
-      "etablissements": {
-       "value": 0.0,
-       "year": 2026,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "places_lits": {
-       "value": 0.0,
-       "year": 2026,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      }
-     },
-     "annee": 2026
-    },
-    "equipements": {
-     "annee": 2025,
-     "denombrement": {
-      "Supérette": {
-       "value": 3.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "Épicerie": {
-       "value": 17.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "Hypermarché / grand magasin": {
-       "value": 2.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "Supermarché": {
-       "value": 5.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "Boulangerie-pâtisserie": {
-       "value": 10.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "Station-service": {
-       "value": 4.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "Station de recharge de véhicules électriques": {
-       "value": 13.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "Coiffure": {
-       "value": 44.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "Médecin généraliste": {
-       "value": 11.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "Pharmacie": {
-       "value": 7.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "Chirurgien-dentiste": {
-       "value": 12.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "Masseur-kinésithérapeute": {
-       "value": 25.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "Infirmier": {
-       "value": 34.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "Psychologue": {
-       "value": 14.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "École maternelle": {
-       "value": 8.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "École primaire": {
-       "value": 13.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "École élémentaire": {
-       "value": 8.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "Collège": {
-       "value": 5.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "Lycée général et/ou technologique": {
-       "value": 1.0,
-       "year": 2025,
-       "source": "insee_dossier_complet",
-       "quality_flag": "ok"
-      },
-      "Lycée d'enseignement professionnel": {
-       "value": null,
-       "quality_flag": "missing",
-       "source": "insee_dossier_complet"
-      },
-      "Bibliothèque": {
-       "value": 4.0,
        "year": 2025,
        "source": "insee_dossier_complet",
        "quality_flag": "ok"
